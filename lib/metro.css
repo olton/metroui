@@ -1542,76 +1542,76 @@ body {
   gap: 48px !important;
 }
 .order-1 {
-  order: 1;
+  order: 1 !important;
 }
 .order-2 {
-  order: 2;
+  order: 2 !important;
 }
 .order-3 {
-  order: 3;
+  order: 3 !important;
 }
 .order-4 {
-  order: 4;
+  order: 4 !important;
 }
 .order-5 {
-  order: 5;
+  order: 5 !important;
 }
 .order-6 {
-  order: 6;
+  order: 6 !important;
 }
 .order-7 {
-  order: 7;
+  order: 7 !important;
 }
 .order-8 {
-  order: 8;
+  order: 8 !important;
 }
 .order-9 {
-  order: 9;
+  order: 9 !important;
 }
 .order-10 {
-  order: 10;
+  order: 10 !important;
 }
 .order-11 {
-  order: 11;
+  order: 11 !important;
 }
 .order-12 {
-  order: 12;
+  order: 12 !important;
 }
 .order-13 {
-  order: 13;
+  order: 13 !important;
 }
 .order-14 {
-  order: 14;
+  order: 14 !important;
 }
 .order-15 {
-  order: 15;
+  order: 15 !important;
 }
 .order-16 {
-  order: 16;
+  order: 16 !important;
 }
 .order-17 {
-  order: 17;
+  order: 17 !important;
 }
 .order-18 {
-  order: 18;
+  order: 18 !important;
 }
 .order-19 {
-  order: 19;
+  order: 19 !important;
 }
 .order-20 {
-  order: 20;
+  order: 20 !important;
 }
 .order-21 {
-  order: 21;
+  order: 21 !important;
 }
 .order-22 {
-  order: 22;
+  order: 22 !important;
 }
 .order-23 {
-  order: 23;
+  order: 23 !important;
 }
 .order-24 {
-  order: 24;
+  order: 24 !important;
 }
 .flex-equal-items > * {
   flex: 1;
@@ -1637,372 +1637,495 @@ body {
 .flex-row-reverse {
   flex-direction: row-reverse !important;
 }
+.align-normal,
 .flex-align-normal {
   align-items: normal !important;
 }
+.align-stretch,
 .flex-align-stretch {
   align-items: stretch !important;
 }
+.align-start,
 .flex-align-start {
   align-items: flex-start !important;
 }
+.align-end,
 .flex-align-end {
   align-items: flex-end !important;
 }
+.align-baseline,
 .flex-align-baseline {
   align-items: baseline !important;
 }
+.align-baseline-first,
 .flex-align-baseline-first {
   align-items: first baseline !important;
 }
+.align-baseline-last,
 .flex-align-baseline-last {
   align-items: last baseline !important;
 }
+.align-center,
 .flex-align-center {
   align-items: center !important;
 }
+.align-center-safe,
 .flex-align-center-safe {
   align-items: safe center !important;
 }
+.align-center-unsafe,
 .flex-align-center-unsafe {
   align-items: unsafe center !important;
 }
+.align-inherit,
 .flex-align-inherit {
   align-items: inherit !important;
 }
+.align-initial,
 .flex-align-initial {
   align-items: initial !important;
 }
+.align-revert,
 .flex-align-revert {
   align-items: revert !important;
 }
+.align-unset,
 .flex-align-unset {
   align-items: unset !important;
 }
+.align-items-normal,
 .flex-align-items-normal {
   align-items: normal !important;
 }
+.align-items-stretch,
 .flex-align-items-stretch {
   align-items: stretch !important;
 }
+.align-items-start,
 .flex-align-items-start {
   align-items: flex-start !important;
 }
+.align-items-end,
 .flex-align-items-end {
   align-items: flex-end !important;
 }
+.align-items-baseline,
 .flex-align-items-baseline {
   align-items: baseline !important;
 }
+.align-items-baseline-first,
 .flex-align-items-baseline-first {
   align-items: first baseline !important;
 }
+.align-items-baseline-last,
 .flex-align-items-baseline-last {
   align-items: last baseline !important;
 }
+.align-items-center,
 .flex-align-items-center {
   align-items: center !important;
 }
+.align-items-center-safe,
 .flex-align-items-center-safe {
   align-items: safe center !important;
 }
+.align-items-center-unsafe,
 .flex-align-items-center-unsafe {
   align-items: unsafe center !important;
 }
+.align-items-inherit,
 .flex-align-items-inherit {
   align-items: inherit !important;
 }
+.align-items-initial,
 .flex-align-items-initial {
   align-items: initial !important;
 }
+.align-items-revert,
 .flex-align-items-revert {
   align-items: revert !important;
 }
+.align-items-unset,
 .flex-align-items-unset {
   align-items: unset !important;
 }
+.align-self-auto,
 .flex-align-self-auto {
   align-self: auto !important;
 }
+.align-self-normal,
 .flex-align-self-normal {
   align-self: normal !important;
 }
+.align-self-start,
 .flex-align-self-start {
   align-self: flex-start !important;
 }
+.align-self-end,
 .flex-align-self-end {
   align-self: flex-end !important;
 }
+.align-self-center,
 .flex-align-self-center {
   align-self: center !important;
 }
+.align-self-center-safe,
 .flex-align-self-center-safe {
   align-self: safe center !important;
 }
+.align-self-center-unsafe,
 .flex-align-self-center-unsafe {
   align-self: unsafe center !important;
 }
+.align-self-baseline,
 .flex-align-self-baseline {
   align-self: baseline !important;
 }
+.align-self-baseline-first,
 .flex-align-self-baseline-first {
   align-self: first baseline !important;
 }
+.align-self-baseline-last,
 .flex-align-self-baseline-last {
   align-self: last baseline !important;
 }
+.align-self-stretch,
 .flex-align-self-stretch {
   align-self: stretch !important;
 }
+.align-self-inherit,
 .flex-align-self-inherit {
   align-self: inherit !important;
 }
+.align-self-initial,
 .flex-align-self-initial {
   align-self: initial !important;
 }
+.align-self-revert,
 .flex-align-self-revert {
   align-self: revert !important;
 }
+.align-self-unset,
 .flex-align-self-unset {
   align-self: unset !important;
 }
+.align-content-normal,
 .flex-align-content-normal {
   align-content: normal !important;
 }
+.align-content-start,
 .flex-align-content-start {
   align-content: flex-start !important;
 }
+.align-content-end,
 .flex-align-content-end {
   align-content: flex-end !important;
 }
+.align-content-baseline,
 .flex-align-content-baseline {
   align-content: baseline !important;
 }
+.align-content-baseline-first,
 .flex-align-content-baseline-first {
   align-content: first baseline !important;
 }
+.align-content-baseline-last,
 .flex-align-content-baseline-last {
   align-content: last baseline !important;
 }
+.align-content-between,
 .flex-align-content-between {
   align-content: space-between !important;
 }
+.align-content-around,
 .flex-align-content-around {
   align-content: space-around !important;
 }
+.align-content-evenly,
 .flex-align-content-evenly {
   align-content: space-evenly !important;
 }
+.align-content-stretch,
 .flex-align-content-stretch {
   align-content: stretch !important;
 }
+.align-content-center,
 .flex-align-content-center {
   align-content: center !important;
 }
+.align-content-center-safe,
 .flex-align-content-center-safe {
   align-content: safe center !important;
 }
+.align-content-center-unsafe,
 .flex-align-content-center-unsafe {
   align-content: unsafe center !important;
 }
+.align-content-inherit,
 .flex-align-content-inherit {
   align-content: inherit !important;
 }
+.align-content-initial,
 .flex-align-content-initial {
   align-content: initial !important;
 }
+.align-content-revert,
 .flex-align-content-revert {
   align-content: revert !important;
 }
+.align-content-unset,
 .flex-align-content-unset {
   align-content: unset !important;
 }
+.justify-items-normal,
 .flex-justify-items-normal {
   justify-items: normal !important;
 }
+.justify-items-stretch,
 .flex-justify-items-stretch {
   justify-items: stretch !important;
 }
+.justify-items-start,
 .flex-justify-items-start {
   justify-items: flex-start !important;
 }
+.justify-items-end,
 .flex-justify-items-end {
   justify-items: flex-end !important;
 }
+.justify-items-left,
 .flex-justify-items-left {
   justify-items: left !important;
 }
+.justify-items-right,
 .flex-justify-items-right {
   justify-items: right !important;
 }
+.justify-items-baseline,
 .flex-justify-items-baseline {
   justify-items: baseline !important;
 }
+.justify-items-baseline-first,
 .flex-justify-items-baseline-first {
   justify-items: first baseline !important;
 }
+.justify-items-baseline-last,
 .flex-justify-items-baseline-last {
   justify-items: last baseline !important;
 }
+.justify-items-center,
 .flex-justify-items-center {
   justify-items: center !important;
 }
+.justify-items-center-safe,
 .flex-justify-items-center-safe {
   justify-items: safe center !important;
 }
+.justify-items-center-unsafe,
 .flex-justify-items-center-unsafe {
   justify-items: unsafe center !important;
 }
+.justify-items-inherit,
 .flex-justify-items-inherit {
   justify-items: inherit !important;
 }
+.justify-items-initial,
 .flex-justify-items-initial {
   justify-items: initial !important;
 }
+.justify-items-revert,
 .flex-justify-items-revert {
   justify-items: revert !important;
 }
+.justify-items-unset,
 .flex-justify-items-unset {
   justify-items: unset !important;
 }
+.justify-self-inherit,
 .flex-justify-self-inherit {
   justify-self: inherit !important;
 }
+.justify-self-initial,
 .flex-justify-self-initial {
   justify-self: initial !important;
 }
+.justify-self-revert,
 .flex-justify-self-revert {
   justify-self: revert !important;
 }
+.justify-self-unset,
 .flex-justify-self-unset {
   justify-self: unset !important;
 }
+.justify-self-auto,
 .flex-justify-self-auto {
   justify-self: auto !important;
 }
+.justify-self-normal,
 .flex-justify-self-normal {
   justify-self: normal !important;
 }
+.justify-self-start,
 .flex-justify-self-start {
   justify-self: flex-start !important;
 }
+.justify-self-end,
 .flex-justify-self-end {
   justify-self: flex-end !important;
 }
+.justify-self-center,
 .flex-justify-self-center {
   justify-self: center !important;
 }
+.justify-self-stretch,
 .flex-justify-self-stretch {
   justify-self: stretch !important;
 }
+.justify-self-baseline,
 .flex-justify-self-baseline {
   justify-self: baseline !important;
 }
+.justify-self-baseline-first,
 .flex-justify-self-baseline-first {
   justify-self: first baseline !important;
 }
+.justify-self-baseline-last,
 .flex-justify-self-baseline-last {
   justify-self: last baseline !important;
 }
+.justify-self-left,
 .flex-justify-self-left {
   justify-self: left !important;
 }
+.justify-self-right,
 .flex-justify-self-right {
   justify-self: right !important;
 }
+.justify-content-center,
 .flex-justify-content-center {
   justify-content: center !important;
 }
+.justify-content-center-safe,
 .flex-justify-content-center-safe {
   justify-content: safe center !important;
 }
+.justify-content-center-unsafe,
 .flex-justify-content-center-unsafe {
   justify-content: unsafe center !important;
 }
+.justify-content-start,
 .flex-justify-content-start {
   justify-content: flex-start !important;
 }
+.justify-content-end,
 .flex-justify-content-end {
   justify-content: flex-end !important;
 }
+.justify-content-left,
 .flex-justify-content-left {
   justify-content: left !important;
 }
+.justify-content-right,
 .flex-justify-content-right {
   justify-content: right !important;
 }
+.justify-content-normal,
 .flex-justify-content-normal {
   justify-content: normal !important;
 }
+.justify-content-between,
 .flex-justify-content-between {
   justify-content: space-between !important;
 }
+.justify-content-around,
 .flex-justify-content-around {
   justify-content: space-around !important;
 }
+.justify-content-evenly,
 .flex-justify-content-evenly {
   justify-content: space-evenly !important;
 }
+.justify-content-stretch,
 .flex-justify-content-stretch {
   justify-content: stretch !important;
 }
+.justify-content-inherit,
 .flex-justify-content-inherit {
   justify-content: inherit !important;
 }
+.justify-content-initial,
 .flex-justify-content-initial {
   justify-content: initial !important;
 }
+.justify-content-revert,
 .flex-justify-content-revert {
   justify-content: revert !important;
 }
+.justify-content-unset,
 .flex-justify-content-unset {
   justify-content: unset !important;
 }
+.justify-center,
 .flex-justify-center {
   justify-content: center !important;
 }
+.justify-center-safe,
 .flex-justify-center-safe {
   justify-content: safe center !important;
 }
+.justify-center-unsafe,
 .flex-justify-center-unsafe {
   justify-content: unsafe center !important;
 }
+.justify-start,
 .flex-justify-start {
   justify-content: flex-start !important;
 }
+.justify-end,
 .flex-justify-end {
   justify-content: flex-end !important;
 }
+.justify-left,
 .flex-justify-left {
   justify-content: left !important;
 }
+.justify-right,
 .flex-justify-right {
   justify-content: right !important;
 }
+.justify-normal,
 .flex-justify-normal {
   justify-content: normal !important;
 }
+.justify-between,
 .flex-justify-between {
   justify-content: space-between !important;
 }
+.justify-around,
 .flex-justify-around {
   justify-content: space-around !important;
 }
+.justify-evenly,
 .flex-justify-evenly {
   justify-content: space-evenly !important;
 }
+.justify-stretch,
 .flex-justify-stretch {
   justify-content: stretch !important;
 }
+.justify-inherit,
 .flex-justify-inherit {
   justify-content: inherit !important;
 }
+.justify-initial,
 .flex-justify-initial {
   justify-content: initial !important;
 }
+.justify-revert,
 .flex-justify-revert {
   justify-content: revert !important;
 }
+.justify-unset,
 .flex-justify-unset {
   justify-content: unset !important;
 }
@@ -2109,372 +2232,495 @@ body {
     align-items: center !important;
     justify-content: center !important;
   }
+  .align-normal-fs,
   .flex-align-normal-fs {
     align-items: normal !important;
   }
+  .align-stretch-fs,
   .flex-align-stretch-fs {
     align-items: stretch !important;
   }
+  .align-start-fs,
   .flex-align-start-fs {
     align-items: flex-start !important;
   }
+  .align-end-fs,
   .flex-align-end-fs {
     align-items: flex-end !important;
   }
+  .align-baseline-fs,
   .flex-align-baseline-fs {
     align-items: baseline !important;
   }
+  .align-baseline-first-fs,
   .flex-align-baseline-first-fs {
     align-items: first baseline !important;
   }
+  .align-baseline-last-fs,
   .flex-align-baseline-last-fs {
     align-items: last baseline !important;
   }
+  .align-center-fs,
   .flex-align-center-fs {
     align-items: center !important;
   }
+  .align-center-safe-fs,
   .flex-align-center-safe-fs {
     align-items: safe center !important;
   }
+  .align-center-unsafe-fs,
   .flex-align-center-unsafe-fs {
     align-items: unsafe center !important;
   }
+  .align-inherit-fs,
   .flex-align-inherit-fs {
     align-items: inherit !important;
   }
+  .align-initial-fs,
   .flex-align-initial-fs {
     align-items: initial !important;
   }
+  .align-revert-fs,
   .flex-align-revert-fs {
     align-items: revert !important;
   }
+  .align-unset-fs,
   .flex-align-unset-fs {
     align-items: unset !important;
   }
+  .align-items-normal-fs,
   .flex-align-items-normal-fs {
     align-items: normal !important;
   }
+  .align-items-stretch-fs,
   .flex-align-items-stretch-fs {
     align-items: stretch !important;
   }
+  .align-items-start-fs,
   .flex-align-items-start-fs {
     align-items: flex-start !important;
   }
+  .align-items-end-fs,
   .flex-align-items-end-fs {
     align-items: flex-end !important;
   }
+  .align-items-baseline-fs,
   .flex-align-items-baseline-fs {
     align-items: baseline !important;
   }
+  .align-items-baseline-first-fs,
   .flex-align-items-baseline-first-fs {
     align-items: first baseline !important;
   }
+  .align-items-baseline-last-fs,
   .flex-align-items-baseline-last-fs {
     align-items: last baseline !important;
   }
+  .align-items-center-fs,
   .flex-align-items-center-fs {
     align-items: center !important;
   }
+  .align-items-center-safe-fs,
   .flex-align-items-center-safe-fs {
     align-items: safe center !important;
   }
+  .align-items-center-unsafe-fs,
   .flex-align-items-center-unsafe-fs {
     align-items: unsafe center !important;
   }
+  .align-items-inherit-fs,
   .flex-align-items-inherit-fs {
     align-items: inherit !important;
   }
+  .align-items-initial-fs,
   .flex-align-items-initial-fs {
     align-items: initial !important;
   }
+  .align-items-revert-fs,
   .flex-align-items-revert-fs {
     align-items: revert !important;
   }
+  .align-items-unset-fs,
   .flex-align-items-unset-fs {
     align-items: unset !important;
   }
+  .align-self-auto-fs,
   .flex-align-self-auto-fs {
     align-self: auto !important;
   }
+  .align-self-normal-fs,
   .flex-align-self-normal-fs {
     align-self: normal !important;
   }
+  .align-self-start-fs,
   .flex-align-self-start-fs {
     align-self: flex-start !important;
   }
+  .align-self-end-fs,
   .flex-align-self-end-fs {
     align-self: flex-end !important;
   }
+  .align-self-center-fs,
   .flex-align-self-center-fs {
     align-self: center !important;
   }
+  .align-self-center-safe-fs,
   .flex-align-self-center-safe-fs {
     align-self: safe center !important;
   }
+  .align-self-center-unsafe-fs,
   .flex-align-self-center-unsafe-fs {
     align-self: unsafe center !important;
   }
+  .align-self-baseline-fs,
   .flex-align-self-baseline-fs {
     align-self: baseline !important;
   }
+  .align-self-baseline-first-fs,
   .flex-align-self-baseline-first-fs {
     align-self: first baseline !important;
   }
+  .align-self-baseline-last-fs,
   .flex-align-self-baseline-last-fs {
     align-self: last baseline !important;
   }
+  .align-self-stretch-fs,
   .flex-align-self-stretch-fs {
     align-self: stretch !important;
   }
+  .align-self-inherit-fs,
   .flex-align-self-inherit-fs {
     align-self: inherit !important;
   }
+  .align-self-initial-fs,
   .flex-align-self-initial-fs {
     align-self: initial !important;
   }
+  .align-self-revert-fs,
   .flex-align-self-revert-fs {
     align-self: revert !important;
   }
+  .align-self-unset-fs,
   .flex-align-self-unset-fs {
     align-self: unset !important;
   }
+  .align-content-normal-fs,
   .flex-align-content-normal-fs {
     align-content: normal !important;
   }
+  .align-content-start-fs,
   .flex-align-content-start-fs {
     align-content: flex-start !important;
   }
+  .align-content-end-fs,
   .flex-align-content-end-fs {
     align-content: flex-end !important;
   }
+  .align-content-baseline-fs,
   .flex-align-content-baseline-fs {
     align-content: baseline !important;
   }
+  .align-content-baseline-first-fs,
   .flex-align-content-baseline-first-fs {
     align-content: first baseline !important;
   }
+  .align-content-baseline-last-fs,
   .flex-align-content-baseline-last-fs {
     align-content: last baseline !important;
   }
+  .align-content-between-fs,
   .flex-align-content-between-fs {
     align-content: space-between !important;
   }
+  .align-content-around-fs,
   .flex-align-content-around-fs {
     align-content: space-around !important;
   }
+  .align-content-evenly-fs,
   .flex-align-content-evenly-fs {
     align-content: space-evenly !important;
   }
+  .align-content-stretch-fs,
   .flex-align-content-stretch-fs {
     align-content: stretch !important;
   }
+  .align-content-center-fs,
   .flex-align-content-center-fs {
     align-content: center !important;
   }
+  .align-content-center-safe-fs,
   .flex-align-content-center-safe-fs {
     align-content: safe center !important;
   }
+  .align-content-center-unsafe-fs,
   .flex-align-content-center-unsafe-fs {
     align-content: unsafe center !important;
   }
+  .align-content-inherit-fs,
   .flex-align-content-inherit-fs {
     align-content: inherit !important;
   }
+  .align-content-initial-fs,
   .flex-align-content-initial-fs {
     align-content: initial !important;
   }
+  .align-content-revert-fs,
   .flex-align-content-revert-fs {
     align-content: revert !important;
   }
+  .align-content-unset-fs,
   .flex-align-content-unset-fs {
     align-content: unset !important;
   }
+  .justify-items-normal-fs,
   .flex-justify-items-normal-fs {
     justify-items: normal !important;
   }
+  .justify-items-stretch-fs,
   .flex-justify-items-stretch-fs {
     justify-items: stretch !important;
   }
+  .justify-items-start-fs,
   .flex-justify-items-start-fs {
     justify-items: flex-start !important;
   }
+  .justify-items-end-fs,
   .flex-justify-items-end-fs {
     justify-items: flex-end !important;
   }
+  .justify-items-left-fs,
   .flex-justify-items-left-fs {
     justify-items: left !important;
   }
+  .justify-items-right-fs,
   .flex-justify-items-right-fs {
     justify-items: right !important;
   }
+  .justify-items-baseline-fs,
   .flex-justify-items-baseline-fs {
     justify-items: baseline !important;
   }
+  .justify-items-baseline-first-fs,
   .flex-justify-items-baseline-first-fs {
     justify-items: first baseline !important;
   }
+  .justify-items-baseline-last-fs,
   .flex-justify-items-baseline-last-fs {
     justify-items: last baseline !important;
   }
+  .justify-items-center-fs,
   .flex-justify-items-center-fs {
     justify-items: center !important;
   }
+  .justify-items-center-safe-fs,
   .flex-justify-items-center-safe-fs {
     justify-items: safe center !important;
   }
+  .justify-items-center-unsafe-fs,
   .flex-justify-items-center-unsafe-fs {
     justify-items: unsafe center !important;
   }
+  .justify-items-inherit-fs,
   .flex-justify-items-inherit-fs {
     justify-items: inherit !important;
   }
+  .justify-items-initial-fs,
   .flex-justify-items-initial-fs {
     justify-items: initial !important;
   }
+  .justify-items-revert-fs,
   .flex-justify-items-revert-fs {
     justify-items: revert !important;
   }
+  .justify-items-unset-fs,
   .flex-justify-items-unset-fs {
     justify-items: unset !important;
   }
+  .justify-self-inherit-fs,
   .flex-justify-self-inherit-fs {
     justify-self: inherit !important;
   }
+  .justify-self-initial-fs,
   .flex-justify-self-initial-fs {
     justify-self: initial !important;
   }
+  .justify-self-revert-fs,
   .flex-justify-self-revert-fs {
     justify-self: revert !important;
   }
+  .justify-self-unset-fs,
   .flex-justify-self-unset-fs {
     justify-self: unset !important;
   }
+  .justify-self-auto-fs,
   .flex-justify-self-auto-fs {
     justify-self: auto !important;
   }
+  .justify-self-normal-fs,
   .flex-justify-self-normal-fs {
     justify-self: normal !important;
   }
+  .justify-self-start-fs,
   .flex-justify-self-start-fs {
     justify-self: flex-start !important;
   }
+  .justify-self-end-fs,
   .flex-justify-self-end-fs {
     justify-self: flex-end !important;
   }
+  .justify-self-center-fs,
   .flex-justify-self-center-fs {
     justify-self: center !important;
   }
+  .justify-self-stretch-fs,
   .flex-justify-self-stretch-fs {
     justify-self: stretch !important;
   }
+  .justify-self-baseline-fs,
   .flex-justify-self-baseline-fs {
     justify-self: baseline !important;
   }
+  .justify-self-baseline-first-fs,
   .flex-justify-self-baseline-first-fs {
     justify-self: first baseline !important;
   }
+  .justify-self-baseline-last-fs,
   .flex-justify-self-baseline-last-fs {
     justify-self: last baseline !important;
   }
+  .justify-self-left-fs,
   .flex-justify-self-left-fs {
     justify-self: left !important;
   }
+  .justify-self-right-fs,
   .flex-justify-self-right-fs {
     justify-self: right !important;
   }
+  .justify-content-center-fs,
   .flex-justify-content-center-fs {
     justify-content: center !important;
   }
+  .justify-content-center-safe-fs,
   .flex-justify-content-center-safe-fs {
     justify-content: safe center !important;
   }
+  .justify-content-center-unsafe-fs,
   .flex-justify-content-center-unsafe-fs {
     justify-content: unsafe center !important;
   }
+  .justify-content-start-fs,
   .flex-justify-content-start-fs {
     justify-content: flex-start !important;
   }
+  .justify-content-end-fs,
   .flex-justify-content-end-fs {
     justify-content: flex-end !important;
   }
+  .justify-content-left-fs,
   .flex-justify-content-left-fs {
     justify-content: left !important;
   }
+  .justify-content-right-fs,
   .flex-justify-content-right-fs {
     justify-content: right !important;
   }
+  .justify-content-normal-fs,
   .flex-justify-content-normal-fs {
     justify-content: normal !important;
   }
+  .justify-content-between-fs,
   .flex-justify-content-between-fs {
     justify-content: space-between !important;
   }
+  .justify-content-around-fs,
   .flex-justify-content-around-fs {
     justify-content: space-around !important;
   }
+  .justify-content-evenly-fs,
   .flex-justify-content-evenly-fs {
     justify-content: space-evenly !important;
   }
+  .justify-content-stretch-fs,
   .flex-justify-content-stretch-fs {
     justify-content: stretch !important;
   }
+  .justify-content-inherit-fs,
   .flex-justify-content-inherit-fs {
     justify-content: inherit !important;
   }
+  .justify-content-initial-fs,
   .flex-justify-content-initial-fs {
     justify-content: initial !important;
   }
+  .justify-content-revert-fs,
   .flex-justify-content-revert-fs {
     justify-content: revert !important;
   }
+  .justify-content-unset-fs,
   .flex-justify-content-unset-fs {
     justify-content: unset !important;
   }
+  .justify-center-fs,
   .flex-justify-center-fs {
     justify-content: center !important;
   }
+  .justify-center-safe-fs,
   .flex-justify-center-safe-fs {
     justify-content: safe center !important;
   }
+  .justify-center-unsafe-fs,
   .flex-justify-center-unsafe-fs {
     justify-content: unsafe center !important;
   }
+  .justify-start-fs,
   .flex-justify-start-fs {
     justify-content: flex-start !important;
   }
+  .justify-end-fs,
   .flex-justify-end-fs {
     justify-content: flex-end !important;
   }
+  .justify-left-fs,
   .flex-justify-left-fs {
     justify-content: left !important;
   }
+  .justify-right-fs,
   .flex-justify-right-fs {
     justify-content: right !important;
   }
+  .justify-normal-fs,
   .flex-justify-normal-fs {
     justify-content: normal !important;
   }
+  .justify-between-fs,
   .flex-justify-between-fs {
     justify-content: space-between !important;
   }
+  .justify-around-fs,
   .flex-justify-around-fs {
     justify-content: space-around !important;
   }
+  .justify-evenly-fs,
   .flex-justify-evenly-fs {
     justify-content: space-evenly !important;
   }
+  .justify-stretch-fs,
   .flex-justify-stretch-fs {
     justify-content: stretch !important;
   }
+  .justify-inherit-fs,
   .flex-justify-inherit-fs {
     justify-content: inherit !important;
   }
+  .justify-initial-fs,
   .flex-justify-initial-fs {
     justify-content: initial !important;
   }
+  .justify-revert-fs,
   .flex-justify-revert-fs {
     justify-content: revert !important;
   }
+  .justify-unset-fs,
   .flex-justify-unset-fs {
     justify-content: unset !important;
   }
@@ -2650,372 +2896,495 @@ body {
     align-items: center !important;
     justify-content: center !important;
   }
+  .align-normal-xs,
   .flex-align-normal-xs {
     align-items: normal !important;
   }
+  .align-stretch-xs,
   .flex-align-stretch-xs {
     align-items: stretch !important;
   }
+  .align-start-xs,
   .flex-align-start-xs {
     align-items: flex-start !important;
   }
+  .align-end-xs,
   .flex-align-end-xs {
     align-items: flex-end !important;
   }
+  .align-baseline-xs,
   .flex-align-baseline-xs {
     align-items: baseline !important;
   }
+  .align-baseline-first-xs,
   .flex-align-baseline-first-xs {
     align-items: first baseline !important;
   }
+  .align-baseline-last-xs,
   .flex-align-baseline-last-xs {
     align-items: last baseline !important;
   }
+  .align-center-xs,
   .flex-align-center-xs {
     align-items: center !important;
   }
+  .align-center-safe-xs,
   .flex-align-center-safe-xs {
     align-items: safe center !important;
   }
+  .align-center-unsafe-xs,
   .flex-align-center-unsafe-xs {
     align-items: unsafe center !important;
   }
+  .align-inherit-xs,
   .flex-align-inherit-xs {
     align-items: inherit !important;
   }
+  .align-initial-xs,
   .flex-align-initial-xs {
     align-items: initial !important;
   }
+  .align-revert-xs,
   .flex-align-revert-xs {
     align-items: revert !important;
   }
+  .align-unset-xs,
   .flex-align-unset-xs {
     align-items: unset !important;
   }
+  .align-items-normal-xs,
   .flex-align-items-normal-xs {
     align-items: normal !important;
   }
+  .align-items-stretch-xs,
   .flex-align-items-stretch-xs {
     align-items: stretch !important;
   }
+  .align-items-start-xs,
   .flex-align-items-start-xs {
     align-items: flex-start !important;
   }
+  .align-items-end-xs,
   .flex-align-items-end-xs {
     align-items: flex-end !important;
   }
+  .align-items-baseline-xs,
   .flex-align-items-baseline-xs {
     align-items: baseline !important;
   }
+  .align-items-baseline-first-xs,
   .flex-align-items-baseline-first-xs {
     align-items: first baseline !important;
   }
+  .align-items-baseline-last-xs,
   .flex-align-items-baseline-last-xs {
     align-items: last baseline !important;
   }
+  .align-items-center-xs,
   .flex-align-items-center-xs {
     align-items: center !important;
   }
+  .align-items-center-safe-xs,
   .flex-align-items-center-safe-xs {
     align-items: safe center !important;
   }
+  .align-items-center-unsafe-xs,
   .flex-align-items-center-unsafe-xs {
     align-items: unsafe center !important;
   }
+  .align-items-inherit-xs,
   .flex-align-items-inherit-xs {
     align-items: inherit !important;
   }
+  .align-items-initial-xs,
   .flex-align-items-initial-xs {
     align-items: initial !important;
   }
+  .align-items-revert-xs,
   .flex-align-items-revert-xs {
     align-items: revert !important;
   }
+  .align-items-unset-xs,
   .flex-align-items-unset-xs {
     align-items: unset !important;
   }
+  .align-self-auto-xs,
   .flex-align-self-auto-xs {
     align-self: auto !important;
   }
+  .align-self-normal-xs,
   .flex-align-self-normal-xs {
     align-self: normal !important;
   }
+  .align-self-start-xs,
   .flex-align-self-start-xs {
     align-self: flex-start !important;
   }
+  .align-self-end-xs,
   .flex-align-self-end-xs {
     align-self: flex-end !important;
   }
+  .align-self-center-xs,
   .flex-align-self-center-xs {
     align-self: center !important;
   }
+  .align-self-center-safe-xs,
   .flex-align-self-center-safe-xs {
     align-self: safe center !important;
   }
+  .align-self-center-unsafe-xs,
   .flex-align-self-center-unsafe-xs {
     align-self: unsafe center !important;
   }
+  .align-self-baseline-xs,
   .flex-align-self-baseline-xs {
     align-self: baseline !important;
   }
+  .align-self-baseline-first-xs,
   .flex-align-self-baseline-first-xs {
     align-self: first baseline !important;
   }
+  .align-self-baseline-last-xs,
   .flex-align-self-baseline-last-xs {
     align-self: last baseline !important;
   }
+  .align-self-stretch-xs,
   .flex-align-self-stretch-xs {
     align-self: stretch !important;
   }
+  .align-self-inherit-xs,
   .flex-align-self-inherit-xs {
     align-self: inherit !important;
   }
+  .align-self-initial-xs,
   .flex-align-self-initial-xs {
     align-self: initial !important;
   }
+  .align-self-revert-xs,
   .flex-align-self-revert-xs {
     align-self: revert !important;
   }
+  .align-self-unset-xs,
   .flex-align-self-unset-xs {
     align-self: unset !important;
   }
+  .align-content-normal-xs,
   .flex-align-content-normal-xs {
     align-content: normal !important;
   }
+  .align-content-start-xs,
   .flex-align-content-start-xs {
     align-content: flex-start !important;
   }
+  .align-content-end-xs,
   .flex-align-content-end-xs {
     align-content: flex-end !important;
   }
+  .align-content-baseline-xs,
   .flex-align-content-baseline-xs {
     align-content: baseline !important;
   }
+  .align-content-baseline-first-xs,
   .flex-align-content-baseline-first-xs {
     align-content: first baseline !important;
   }
+  .align-content-baseline-last-xs,
   .flex-align-content-baseline-last-xs {
     align-content: last baseline !important;
   }
+  .align-content-between-xs,
   .flex-align-content-between-xs {
     align-content: space-between !important;
   }
+  .align-content-around-xs,
   .flex-align-content-around-xs {
     align-content: space-around !important;
   }
+  .align-content-evenly-xs,
   .flex-align-content-evenly-xs {
     align-content: space-evenly !important;
   }
+  .align-content-stretch-xs,
   .flex-align-content-stretch-xs {
     align-content: stretch !important;
   }
+  .align-content-center-xs,
   .flex-align-content-center-xs {
     align-content: center !important;
   }
+  .align-content-center-safe-xs,
   .flex-align-content-center-safe-xs {
     align-content: safe center !important;
   }
+  .align-content-center-unsafe-xs,
   .flex-align-content-center-unsafe-xs {
     align-content: unsafe center !important;
   }
+  .align-content-inherit-xs,
   .flex-align-content-inherit-xs {
     align-content: inherit !important;
   }
+  .align-content-initial-xs,
   .flex-align-content-initial-xs {
     align-content: initial !important;
   }
+  .align-content-revert-xs,
   .flex-align-content-revert-xs {
     align-content: revert !important;
   }
+  .align-content-unset-xs,
   .flex-align-content-unset-xs {
     align-content: unset !important;
   }
+  .justify-items-normal-xs,
   .flex-justify-items-normal-xs {
     justify-items: normal !important;
   }
+  .justify-items-stretch-xs,
   .flex-justify-items-stretch-xs {
     justify-items: stretch !important;
   }
+  .justify-items-start-xs,
   .flex-justify-items-start-xs {
     justify-items: flex-start !important;
   }
+  .justify-items-end-xs,
   .flex-justify-items-end-xs {
     justify-items: flex-end !important;
   }
+  .justify-items-left-xs,
   .flex-justify-items-left-xs {
     justify-items: left !important;
   }
+  .justify-items-right-xs,
   .flex-justify-items-right-xs {
     justify-items: right !important;
   }
+  .justify-items-baseline-xs,
   .flex-justify-items-baseline-xs {
     justify-items: baseline !important;
   }
+  .justify-items-baseline-first-xs,
   .flex-justify-items-baseline-first-xs {
     justify-items: first baseline !important;
   }
+  .justify-items-baseline-last-xs,
   .flex-justify-items-baseline-last-xs {
     justify-items: last baseline !important;
   }
+  .justify-items-center-xs,
   .flex-justify-items-center-xs {
     justify-items: center !important;
   }
+  .justify-items-center-safe-xs,
   .flex-justify-items-center-safe-xs {
     justify-items: safe center !important;
   }
+  .justify-items-center-unsafe-xs,
   .flex-justify-items-center-unsafe-xs {
     justify-items: unsafe center !important;
   }
+  .justify-items-inherit-xs,
   .flex-justify-items-inherit-xs {
     justify-items: inherit !important;
   }
+  .justify-items-initial-xs,
   .flex-justify-items-initial-xs {
     justify-items: initial !important;
   }
+  .justify-items-revert-xs,
   .flex-justify-items-revert-xs {
     justify-items: revert !important;
   }
+  .justify-items-unset-xs,
   .flex-justify-items-unset-xs {
     justify-items: unset !important;
   }
+  .justify-self-inherit-xs,
   .flex-justify-self-inherit-xs {
     justify-self: inherit !important;
   }
+  .justify-self-initial-xs,
   .flex-justify-self-initial-xs {
     justify-self: initial !important;
   }
+  .justify-self-revert-xs,
   .flex-justify-self-revert-xs {
     justify-self: revert !important;
   }
+  .justify-self-unset-xs,
   .flex-justify-self-unset-xs {
     justify-self: unset !important;
   }
+  .justify-self-auto-xs,
   .flex-justify-self-auto-xs {
     justify-self: auto !important;
   }
+  .justify-self-normal-xs,
   .flex-justify-self-normal-xs {
     justify-self: normal !important;
   }
+  .justify-self-start-xs,
   .flex-justify-self-start-xs {
     justify-self: flex-start !important;
   }
+  .justify-self-end-xs,
   .flex-justify-self-end-xs {
     justify-self: flex-end !important;
   }
+  .justify-self-center-xs,
   .flex-justify-self-center-xs {
     justify-self: center !important;
   }
+  .justify-self-stretch-xs,
   .flex-justify-self-stretch-xs {
     justify-self: stretch !important;
   }
+  .justify-self-baseline-xs,
   .flex-justify-self-baseline-xs {
     justify-self: baseline !important;
   }
+  .justify-self-baseline-first-xs,
   .flex-justify-self-baseline-first-xs {
     justify-self: first baseline !important;
   }
+  .justify-self-baseline-last-xs,
   .flex-justify-self-baseline-last-xs {
     justify-self: last baseline !important;
   }
+  .justify-self-left-xs,
   .flex-justify-self-left-xs {
     justify-self: left !important;
   }
+  .justify-self-right-xs,
   .flex-justify-self-right-xs {
     justify-self: right !important;
   }
+  .justify-content-center-xs,
   .flex-justify-content-center-xs {
     justify-content: center !important;
   }
+  .justify-content-center-safe-xs,
   .flex-justify-content-center-safe-xs {
     justify-content: safe center !important;
   }
+  .justify-content-center-unsafe-xs,
   .flex-justify-content-center-unsafe-xs {
     justify-content: unsafe center !important;
   }
+  .justify-content-start-xs,
   .flex-justify-content-start-xs {
     justify-content: flex-start !important;
   }
+  .justify-content-end-xs,
   .flex-justify-content-end-xs {
     justify-content: flex-end !important;
   }
+  .justify-content-left-xs,
   .flex-justify-content-left-xs {
     justify-content: left !important;
   }
+  .justify-content-right-xs,
   .flex-justify-content-right-xs {
     justify-content: right !important;
   }
+  .justify-content-normal-xs,
   .flex-justify-content-normal-xs {
     justify-content: normal !important;
   }
+  .justify-content-between-xs,
   .flex-justify-content-between-xs {
     justify-content: space-between !important;
   }
+  .justify-content-around-xs,
   .flex-justify-content-around-xs {
     justify-content: space-around !important;
   }
+  .justify-content-evenly-xs,
   .flex-justify-content-evenly-xs {
     justify-content: space-evenly !important;
   }
+  .justify-content-stretch-xs,
   .flex-justify-content-stretch-xs {
     justify-content: stretch !important;
   }
+  .justify-content-inherit-xs,
   .flex-justify-content-inherit-xs {
     justify-content: inherit !important;
   }
+  .justify-content-initial-xs,
   .flex-justify-content-initial-xs {
     justify-content: initial !important;
   }
+  .justify-content-revert-xs,
   .flex-justify-content-revert-xs {
     justify-content: revert !important;
   }
+  .justify-content-unset-xs,
   .flex-justify-content-unset-xs {
     justify-content: unset !important;
   }
+  .justify-center-xs,
   .flex-justify-center-xs {
     justify-content: center !important;
   }
+  .justify-center-safe-xs,
   .flex-justify-center-safe-xs {
     justify-content: safe center !important;
   }
+  .justify-center-unsafe-xs,
   .flex-justify-center-unsafe-xs {
     justify-content: unsafe center !important;
   }
+  .justify-start-xs,
   .flex-justify-start-xs {
     justify-content: flex-start !important;
   }
+  .justify-end-xs,
   .flex-justify-end-xs {
     justify-content: flex-end !important;
   }
+  .justify-left-xs,
   .flex-justify-left-xs {
     justify-content: left !important;
   }
+  .justify-right-xs,
   .flex-justify-right-xs {
     justify-content: right !important;
   }
+  .justify-normal-xs,
   .flex-justify-normal-xs {
     justify-content: normal !important;
   }
+  .justify-between-xs,
   .flex-justify-between-xs {
     justify-content: space-between !important;
   }
+  .justify-around-xs,
   .flex-justify-around-xs {
     justify-content: space-around !important;
   }
+  .justify-evenly-xs,
   .flex-justify-evenly-xs {
     justify-content: space-evenly !important;
   }
+  .justify-stretch-xs,
   .flex-justify-stretch-xs {
     justify-content: stretch !important;
   }
+  .justify-inherit-xs,
   .flex-justify-inherit-xs {
     justify-content: inherit !important;
   }
+  .justify-initial-xs,
   .flex-justify-initial-xs {
     justify-content: initial !important;
   }
+  .justify-revert-xs,
   .flex-justify-revert-xs {
     justify-content: revert !important;
   }
+  .justify-unset-xs,
   .flex-justify-unset-xs {
     justify-content: unset !important;
   }
@@ -3191,372 +3560,495 @@ body {
     align-items: center !important;
     justify-content: center !important;
   }
+  .align-normal-sm,
   .flex-align-normal-sm {
     align-items: normal !important;
   }
+  .align-stretch-sm,
   .flex-align-stretch-sm {
     align-items: stretch !important;
   }
+  .align-start-sm,
   .flex-align-start-sm {
     align-items: flex-start !important;
   }
+  .align-end-sm,
   .flex-align-end-sm {
     align-items: flex-end !important;
   }
+  .align-baseline-sm,
   .flex-align-baseline-sm {
     align-items: baseline !important;
   }
+  .align-baseline-first-sm,
   .flex-align-baseline-first-sm {
     align-items: first baseline !important;
   }
+  .align-baseline-last-sm,
   .flex-align-baseline-last-sm {
     align-items: last baseline !important;
   }
+  .align-center-sm,
   .flex-align-center-sm {
     align-items: center !important;
   }
+  .align-center-safe-sm,
   .flex-align-center-safe-sm {
     align-items: safe center !important;
   }
+  .align-center-unsafe-sm,
   .flex-align-center-unsafe-sm {
     align-items: unsafe center !important;
   }
+  .align-inherit-sm,
   .flex-align-inherit-sm {
     align-items: inherit !important;
   }
+  .align-initial-sm,
   .flex-align-initial-sm {
     align-items: initial !important;
   }
+  .align-revert-sm,
   .flex-align-revert-sm {
     align-items: revert !important;
   }
+  .align-unset-sm,
   .flex-align-unset-sm {
     align-items: unset !important;
   }
+  .align-items-normal-sm,
   .flex-align-items-normal-sm {
     align-items: normal !important;
   }
+  .align-items-stretch-sm,
   .flex-align-items-stretch-sm {
     align-items: stretch !important;
   }
+  .align-items-start-sm,
   .flex-align-items-start-sm {
     align-items: flex-start !important;
   }
+  .align-items-end-sm,
   .flex-align-items-end-sm {
     align-items: flex-end !important;
   }
+  .align-items-baseline-sm,
   .flex-align-items-baseline-sm {
     align-items: baseline !important;
   }
+  .align-items-baseline-first-sm,
   .flex-align-items-baseline-first-sm {
     align-items: first baseline !important;
   }
+  .align-items-baseline-last-sm,
   .flex-align-items-baseline-last-sm {
     align-items: last baseline !important;
   }
+  .align-items-center-sm,
   .flex-align-items-center-sm {
     align-items: center !important;
   }
+  .align-items-center-safe-sm,
   .flex-align-items-center-safe-sm {
     align-items: safe center !important;
   }
+  .align-items-center-unsafe-sm,
   .flex-align-items-center-unsafe-sm {
     align-items: unsafe center !important;
   }
+  .align-items-inherit-sm,
   .flex-align-items-inherit-sm {
     align-items: inherit !important;
   }
+  .align-items-initial-sm,
   .flex-align-items-initial-sm {
     align-items: initial !important;
   }
+  .align-items-revert-sm,
   .flex-align-items-revert-sm {
     align-items: revert !important;
   }
+  .align-items-unset-sm,
   .flex-align-items-unset-sm {
     align-items: unset !important;
   }
+  .align-self-auto-sm,
   .flex-align-self-auto-sm {
     align-self: auto !important;
   }
+  .align-self-normal-sm,
   .flex-align-self-normal-sm {
     align-self: normal !important;
   }
+  .align-self-start-sm,
   .flex-align-self-start-sm {
     align-self: flex-start !important;
   }
+  .align-self-end-sm,
   .flex-align-self-end-sm {
     align-self: flex-end !important;
   }
+  .align-self-center-sm,
   .flex-align-self-center-sm {
     align-self: center !important;
   }
+  .align-self-center-safe-sm,
   .flex-align-self-center-safe-sm {
     align-self: safe center !important;
   }
+  .align-self-center-unsafe-sm,
   .flex-align-self-center-unsafe-sm {
     align-self: unsafe center !important;
   }
+  .align-self-baseline-sm,
   .flex-align-self-baseline-sm {
     align-self: baseline !important;
   }
+  .align-self-baseline-first-sm,
   .flex-align-self-baseline-first-sm {
     align-self: first baseline !important;
   }
+  .align-self-baseline-last-sm,
   .flex-align-self-baseline-last-sm {
     align-self: last baseline !important;
   }
+  .align-self-stretch-sm,
   .flex-align-self-stretch-sm {
     align-self: stretch !important;
   }
+  .align-self-inherit-sm,
   .flex-align-self-inherit-sm {
     align-self: inherit !important;
   }
+  .align-self-initial-sm,
   .flex-align-self-initial-sm {
     align-self: initial !important;
   }
+  .align-self-revert-sm,
   .flex-align-self-revert-sm {
     align-self: revert !important;
   }
+  .align-self-unset-sm,
   .flex-align-self-unset-sm {
     align-self: unset !important;
   }
+  .align-content-normal-sm,
   .flex-align-content-normal-sm {
     align-content: normal !important;
   }
+  .align-content-start-sm,
   .flex-align-content-start-sm {
     align-content: flex-start !important;
   }
+  .align-content-end-sm,
   .flex-align-content-end-sm {
     align-content: flex-end !important;
   }
+  .align-content-baseline-sm,
   .flex-align-content-baseline-sm {
     align-content: baseline !important;
   }
+  .align-content-baseline-first-sm,
   .flex-align-content-baseline-first-sm {
     align-content: first baseline !important;
   }
+  .align-content-baseline-last-sm,
   .flex-align-content-baseline-last-sm {
     align-content: last baseline !important;
   }
+  .align-content-between-sm,
   .flex-align-content-between-sm {
     align-content: space-between !important;
   }
+  .align-content-around-sm,
   .flex-align-content-around-sm {
     align-content: space-around !important;
   }
+  .align-content-evenly-sm,
   .flex-align-content-evenly-sm {
     align-content: space-evenly !important;
   }
+  .align-content-stretch-sm,
   .flex-align-content-stretch-sm {
     align-content: stretch !important;
   }
+  .align-content-center-sm,
   .flex-align-content-center-sm {
     align-content: center !important;
   }
+  .align-content-center-safe-sm,
   .flex-align-content-center-safe-sm {
     align-content: safe center !important;
   }
+  .align-content-center-unsafe-sm,
   .flex-align-content-center-unsafe-sm {
     align-content: unsafe center !important;
   }
+  .align-content-inherit-sm,
   .flex-align-content-inherit-sm {
     align-content: inherit !important;
   }
+  .align-content-initial-sm,
   .flex-align-content-initial-sm {
     align-content: initial !important;
   }
+  .align-content-revert-sm,
   .flex-align-content-revert-sm {
     align-content: revert !important;
   }
+  .align-content-unset-sm,
   .flex-align-content-unset-sm {
     align-content: unset !important;
   }
+  .justify-items-normal-sm,
   .flex-justify-items-normal-sm {
     justify-items: normal !important;
   }
+  .justify-items-stretch-sm,
   .flex-justify-items-stretch-sm {
     justify-items: stretch !important;
   }
+  .justify-items-start-sm,
   .flex-justify-items-start-sm {
     justify-items: flex-start !important;
   }
+  .justify-items-end-sm,
   .flex-justify-items-end-sm {
     justify-items: flex-end !important;
   }
+  .justify-items-left-sm,
   .flex-justify-items-left-sm {
     justify-items: left !important;
   }
+  .justify-items-right-sm,
   .flex-justify-items-right-sm {
     justify-items: right !important;
   }
+  .justify-items-baseline-sm,
   .flex-justify-items-baseline-sm {
     justify-items: baseline !important;
   }
+  .justify-items-baseline-first-sm,
   .flex-justify-items-baseline-first-sm {
     justify-items: first baseline !important;
   }
+  .justify-items-baseline-last-sm,
   .flex-justify-items-baseline-last-sm {
     justify-items: last baseline !important;
   }
+  .justify-items-center-sm,
   .flex-justify-items-center-sm {
     justify-items: center !important;
   }
+  .justify-items-center-safe-sm,
   .flex-justify-items-center-safe-sm {
     justify-items: safe center !important;
   }
+  .justify-items-center-unsafe-sm,
   .flex-justify-items-center-unsafe-sm {
     justify-items: unsafe center !important;
   }
+  .justify-items-inherit-sm,
   .flex-justify-items-inherit-sm {
     justify-items: inherit !important;
   }
+  .justify-items-initial-sm,
   .flex-justify-items-initial-sm {
     justify-items: initial !important;
   }
+  .justify-items-revert-sm,
   .flex-justify-items-revert-sm {
     justify-items: revert !important;
   }
+  .justify-items-unset-sm,
   .flex-justify-items-unset-sm {
     justify-items: unset !important;
   }
+  .justify-self-inherit-sm,
   .flex-justify-self-inherit-sm {
     justify-self: inherit !important;
   }
+  .justify-self-initial-sm,
   .flex-justify-self-initial-sm {
     justify-self: initial !important;
   }
+  .justify-self-revert-sm,
   .flex-justify-self-revert-sm {
     justify-self: revert !important;
   }
+  .justify-self-unset-sm,
   .flex-justify-self-unset-sm {
     justify-self: unset !important;
   }
+  .justify-self-auto-sm,
   .flex-justify-self-auto-sm {
     justify-self: auto !important;
   }
+  .justify-self-normal-sm,
   .flex-justify-self-normal-sm {
     justify-self: normal !important;
   }
+  .justify-self-start-sm,
   .flex-justify-self-start-sm {
     justify-self: flex-start !important;
   }
+  .justify-self-end-sm,
   .flex-justify-self-end-sm {
     justify-self: flex-end !important;
   }
+  .justify-self-center-sm,
   .flex-justify-self-center-sm {
     justify-self: center !important;
   }
+  .justify-self-stretch-sm,
   .flex-justify-self-stretch-sm {
     justify-self: stretch !important;
   }
+  .justify-self-baseline-sm,
   .flex-justify-self-baseline-sm {
     justify-self: baseline !important;
   }
+  .justify-self-baseline-first-sm,
   .flex-justify-self-baseline-first-sm {
     justify-self: first baseline !important;
   }
+  .justify-self-baseline-last-sm,
   .flex-justify-self-baseline-last-sm {
     justify-self: last baseline !important;
   }
+  .justify-self-left-sm,
   .flex-justify-self-left-sm {
     justify-self: left !important;
   }
+  .justify-self-right-sm,
   .flex-justify-self-right-sm {
     justify-self: right !important;
   }
+  .justify-content-center-sm,
   .flex-justify-content-center-sm {
     justify-content: center !important;
   }
+  .justify-content-center-safe-sm,
   .flex-justify-content-center-safe-sm {
     justify-content: safe center !important;
   }
+  .justify-content-center-unsafe-sm,
   .flex-justify-content-center-unsafe-sm {
     justify-content: unsafe center !important;
   }
+  .justify-content-start-sm,
   .flex-justify-content-start-sm {
     justify-content: flex-start !important;
   }
+  .justify-content-end-sm,
   .flex-justify-content-end-sm {
     justify-content: flex-end !important;
   }
+  .justify-content-left-sm,
   .flex-justify-content-left-sm {
     justify-content: left !important;
   }
+  .justify-content-right-sm,
   .flex-justify-content-right-sm {
     justify-content: right !important;
   }
+  .justify-content-normal-sm,
   .flex-justify-content-normal-sm {
     justify-content: normal !important;
   }
+  .justify-content-between-sm,
   .flex-justify-content-between-sm {
     justify-content: space-between !important;
   }
+  .justify-content-around-sm,
   .flex-justify-content-around-sm {
     justify-content: space-around !important;
   }
+  .justify-content-evenly-sm,
   .flex-justify-content-evenly-sm {
     justify-content: space-evenly !important;
   }
+  .justify-content-stretch-sm,
   .flex-justify-content-stretch-sm {
     justify-content: stretch !important;
   }
+  .justify-content-inherit-sm,
   .flex-justify-content-inherit-sm {
     justify-content: inherit !important;
   }
+  .justify-content-initial-sm,
   .flex-justify-content-initial-sm {
     justify-content: initial !important;
   }
+  .justify-content-revert-sm,
   .flex-justify-content-revert-sm {
     justify-content: revert !important;
   }
+  .justify-content-unset-sm,
   .flex-justify-content-unset-sm {
     justify-content: unset !important;
   }
+  .justify-center-sm,
   .flex-justify-center-sm {
     justify-content: center !important;
   }
+  .justify-center-safe-sm,
   .flex-justify-center-safe-sm {
     justify-content: safe center !important;
   }
+  .justify-center-unsafe-sm,
   .flex-justify-center-unsafe-sm {
     justify-content: unsafe center !important;
   }
+  .justify-start-sm,
   .flex-justify-start-sm {
     justify-content: flex-start !important;
   }
+  .justify-end-sm,
   .flex-justify-end-sm {
     justify-content: flex-end !important;
   }
+  .justify-left-sm,
   .flex-justify-left-sm {
     justify-content: left !important;
   }
+  .justify-right-sm,
   .flex-justify-right-sm {
     justify-content: right !important;
   }
+  .justify-normal-sm,
   .flex-justify-normal-sm {
     justify-content: normal !important;
   }
+  .justify-between-sm,
   .flex-justify-between-sm {
     justify-content: space-between !important;
   }
+  .justify-around-sm,
   .flex-justify-around-sm {
     justify-content: space-around !important;
   }
+  .justify-evenly-sm,
   .flex-justify-evenly-sm {
     justify-content: space-evenly !important;
   }
+  .justify-stretch-sm,
   .flex-justify-stretch-sm {
     justify-content: stretch !important;
   }
+  .justify-inherit-sm,
   .flex-justify-inherit-sm {
     justify-content: inherit !important;
   }
+  .justify-initial-sm,
   .flex-justify-initial-sm {
     justify-content: initial !important;
   }
+  .justify-revert-sm,
   .flex-justify-revert-sm {
     justify-content: revert !important;
   }
+  .justify-unset-sm,
   .flex-justify-unset-sm {
     justify-content: unset !important;
   }
@@ -3732,372 +4224,495 @@ body {
     align-items: center !important;
     justify-content: center !important;
   }
+  .align-normal-ld,
   .flex-align-normal-ld {
     align-items: normal !important;
   }
+  .align-stretch-ld,
   .flex-align-stretch-ld {
     align-items: stretch !important;
   }
+  .align-start-ld,
   .flex-align-start-ld {
     align-items: flex-start !important;
   }
+  .align-end-ld,
   .flex-align-end-ld {
     align-items: flex-end !important;
   }
+  .align-baseline-ld,
   .flex-align-baseline-ld {
     align-items: baseline !important;
   }
+  .align-baseline-first-ld,
   .flex-align-baseline-first-ld {
     align-items: first baseline !important;
   }
+  .align-baseline-last-ld,
   .flex-align-baseline-last-ld {
     align-items: last baseline !important;
   }
+  .align-center-ld,
   .flex-align-center-ld {
     align-items: center !important;
   }
+  .align-center-safe-ld,
   .flex-align-center-safe-ld {
     align-items: safe center !important;
   }
+  .align-center-unsafe-ld,
   .flex-align-center-unsafe-ld {
     align-items: unsafe center !important;
   }
+  .align-inherit-ld,
   .flex-align-inherit-ld {
     align-items: inherit !important;
   }
+  .align-initial-ld,
   .flex-align-initial-ld {
     align-items: initial !important;
   }
+  .align-revert-ld,
   .flex-align-revert-ld {
     align-items: revert !important;
   }
+  .align-unset-ld,
   .flex-align-unset-ld {
     align-items: unset !important;
   }
+  .align-items-normal-ld,
   .flex-align-items-normal-ld {
     align-items: normal !important;
   }
+  .align-items-stretch-ld,
   .flex-align-items-stretch-ld {
     align-items: stretch !important;
   }
+  .align-items-start-ld,
   .flex-align-items-start-ld {
     align-items: flex-start !important;
   }
+  .align-items-end-ld,
   .flex-align-items-end-ld {
     align-items: flex-end !important;
   }
+  .align-items-baseline-ld,
   .flex-align-items-baseline-ld {
     align-items: baseline !important;
   }
+  .align-items-baseline-first-ld,
   .flex-align-items-baseline-first-ld {
     align-items: first baseline !important;
   }
+  .align-items-baseline-last-ld,
   .flex-align-items-baseline-last-ld {
     align-items: last baseline !important;
   }
+  .align-items-center-ld,
   .flex-align-items-center-ld {
     align-items: center !important;
   }
+  .align-items-center-safe-ld,
   .flex-align-items-center-safe-ld {
     align-items: safe center !important;
   }
+  .align-items-center-unsafe-ld,
   .flex-align-items-center-unsafe-ld {
     align-items: unsafe center !important;
   }
+  .align-items-inherit-ld,
   .flex-align-items-inherit-ld {
     align-items: inherit !important;
   }
+  .align-items-initial-ld,
   .flex-align-items-initial-ld {
     align-items: initial !important;
   }
+  .align-items-revert-ld,
   .flex-align-items-revert-ld {
     align-items: revert !important;
   }
+  .align-items-unset-ld,
   .flex-align-items-unset-ld {
     align-items: unset !important;
   }
+  .align-self-auto-ld,
   .flex-align-self-auto-ld {
     align-self: auto !important;
   }
+  .align-self-normal-ld,
   .flex-align-self-normal-ld {
     align-self: normal !important;
   }
+  .align-self-start-ld,
   .flex-align-self-start-ld {
     align-self: flex-start !important;
   }
+  .align-self-end-ld,
   .flex-align-self-end-ld {
     align-self: flex-end !important;
   }
+  .align-self-center-ld,
   .flex-align-self-center-ld {
     align-self: center !important;
   }
+  .align-self-center-safe-ld,
   .flex-align-self-center-safe-ld {
     align-self: safe center !important;
   }
+  .align-self-center-unsafe-ld,
   .flex-align-self-center-unsafe-ld {
     align-self: unsafe center !important;
   }
+  .align-self-baseline-ld,
   .flex-align-self-baseline-ld {
     align-self: baseline !important;
   }
+  .align-self-baseline-first-ld,
   .flex-align-self-baseline-first-ld {
     align-self: first baseline !important;
   }
+  .align-self-baseline-last-ld,
   .flex-align-self-baseline-last-ld {
     align-self: last baseline !important;
   }
+  .align-self-stretch-ld,
   .flex-align-self-stretch-ld {
     align-self: stretch !important;
   }
+  .align-self-inherit-ld,
   .flex-align-self-inherit-ld {
     align-self: inherit !important;
   }
+  .align-self-initial-ld,
   .flex-align-self-initial-ld {
     align-self: initial !important;
   }
+  .align-self-revert-ld,
   .flex-align-self-revert-ld {
     align-self: revert !important;
   }
+  .align-self-unset-ld,
   .flex-align-self-unset-ld {
     align-self: unset !important;
   }
+  .align-content-normal-ld,
   .flex-align-content-normal-ld {
     align-content: normal !important;
   }
+  .align-content-start-ld,
   .flex-align-content-start-ld {
     align-content: flex-start !important;
   }
+  .align-content-end-ld,
   .flex-align-content-end-ld {
     align-content: flex-end !important;
   }
+  .align-content-baseline-ld,
   .flex-align-content-baseline-ld {
     align-content: baseline !important;
   }
+  .align-content-baseline-first-ld,
   .flex-align-content-baseline-first-ld {
     align-content: first baseline !important;
   }
+  .align-content-baseline-last-ld,
   .flex-align-content-baseline-last-ld {
     align-content: last baseline !important;
   }
+  .align-content-between-ld,
   .flex-align-content-between-ld {
     align-content: space-between !important;
   }
+  .align-content-around-ld,
   .flex-align-content-around-ld {
     align-content: space-around !important;
   }
+  .align-content-evenly-ld,
   .flex-align-content-evenly-ld {
     align-content: space-evenly !important;
   }
+  .align-content-stretch-ld,
   .flex-align-content-stretch-ld {
     align-content: stretch !important;
   }
+  .align-content-center-ld,
   .flex-align-content-center-ld {
     align-content: center !important;
   }
+  .align-content-center-safe-ld,
   .flex-align-content-center-safe-ld {
     align-content: safe center !important;
   }
+  .align-content-center-unsafe-ld,
   .flex-align-content-center-unsafe-ld {
     align-content: unsafe center !important;
   }
+  .align-content-inherit-ld,
   .flex-align-content-inherit-ld {
     align-content: inherit !important;
   }
+  .align-content-initial-ld,
   .flex-align-content-initial-ld {
     align-content: initial !important;
   }
+  .align-content-revert-ld,
   .flex-align-content-revert-ld {
     align-content: revert !important;
   }
+  .align-content-unset-ld,
   .flex-align-content-unset-ld {
     align-content: unset !important;
   }
+  .justify-items-normal-ld,
   .flex-justify-items-normal-ld {
     justify-items: normal !important;
   }
+  .justify-items-stretch-ld,
   .flex-justify-items-stretch-ld {
     justify-items: stretch !important;
   }
+  .justify-items-start-ld,
   .flex-justify-items-start-ld {
     justify-items: flex-start !important;
   }
+  .justify-items-end-ld,
   .flex-justify-items-end-ld {
     justify-items: flex-end !important;
   }
+  .justify-items-left-ld,
   .flex-justify-items-left-ld {
     justify-items: left !important;
   }
+  .justify-items-right-ld,
   .flex-justify-items-right-ld {
     justify-items: right !important;
   }
+  .justify-items-baseline-ld,
   .flex-justify-items-baseline-ld {
     justify-items: baseline !important;
   }
+  .justify-items-baseline-first-ld,
   .flex-justify-items-baseline-first-ld {
     justify-items: first baseline !important;
   }
+  .justify-items-baseline-last-ld,
   .flex-justify-items-baseline-last-ld {
     justify-items: last baseline !important;
   }
+  .justify-items-center-ld,
   .flex-justify-items-center-ld {
     justify-items: center !important;
   }
+  .justify-items-center-safe-ld,
   .flex-justify-items-center-safe-ld {
     justify-items: safe center !important;
   }
+  .justify-items-center-unsafe-ld,
   .flex-justify-items-center-unsafe-ld {
     justify-items: unsafe center !important;
   }
+  .justify-items-inherit-ld,
   .flex-justify-items-inherit-ld {
     justify-items: inherit !important;
   }
+  .justify-items-initial-ld,
   .flex-justify-items-initial-ld {
     justify-items: initial !important;
   }
+  .justify-items-revert-ld,
   .flex-justify-items-revert-ld {
     justify-items: revert !important;
   }
+  .justify-items-unset-ld,
   .flex-justify-items-unset-ld {
     justify-items: unset !important;
   }
+  .justify-self-inherit-ld,
   .flex-justify-self-inherit-ld {
     justify-self: inherit !important;
   }
+  .justify-self-initial-ld,
   .flex-justify-self-initial-ld {
     justify-self: initial !important;
   }
+  .justify-self-revert-ld,
   .flex-justify-self-revert-ld {
     justify-self: revert !important;
   }
+  .justify-self-unset-ld,
   .flex-justify-self-unset-ld {
     justify-self: unset !important;
   }
+  .justify-self-auto-ld,
   .flex-justify-self-auto-ld {
     justify-self: auto !important;
   }
+  .justify-self-normal-ld,
   .flex-justify-self-normal-ld {
     justify-self: normal !important;
   }
+  .justify-self-start-ld,
   .flex-justify-self-start-ld {
     justify-self: flex-start !important;
   }
+  .justify-self-end-ld,
   .flex-justify-self-end-ld {
     justify-self: flex-end !important;
   }
+  .justify-self-center-ld,
   .flex-justify-self-center-ld {
     justify-self: center !important;
   }
+  .justify-self-stretch-ld,
   .flex-justify-self-stretch-ld {
     justify-self: stretch !important;
   }
+  .justify-self-baseline-ld,
   .flex-justify-self-baseline-ld {
     justify-self: baseline !important;
   }
+  .justify-self-baseline-first-ld,
   .flex-justify-self-baseline-first-ld {
     justify-self: first baseline !important;
   }
+  .justify-self-baseline-last-ld,
   .flex-justify-self-baseline-last-ld {
     justify-self: last baseline !important;
   }
+  .justify-self-left-ld,
   .flex-justify-self-left-ld {
     justify-self: left !important;
   }
+  .justify-self-right-ld,
   .flex-justify-self-right-ld {
     justify-self: right !important;
   }
+  .justify-content-center-ld,
   .flex-justify-content-center-ld {
     justify-content: center !important;
   }
+  .justify-content-center-safe-ld,
   .flex-justify-content-center-safe-ld {
     justify-content: safe center !important;
   }
+  .justify-content-center-unsafe-ld,
   .flex-justify-content-center-unsafe-ld {
     justify-content: unsafe center !important;
   }
+  .justify-content-start-ld,
   .flex-justify-content-start-ld {
     justify-content: flex-start !important;
   }
+  .justify-content-end-ld,
   .flex-justify-content-end-ld {
     justify-content: flex-end !important;
   }
+  .justify-content-left-ld,
   .flex-justify-content-left-ld {
     justify-content: left !important;
   }
+  .justify-content-right-ld,
   .flex-justify-content-right-ld {
     justify-content: right !important;
   }
+  .justify-content-normal-ld,
   .flex-justify-content-normal-ld {
     justify-content: normal !important;
   }
+  .justify-content-between-ld,
   .flex-justify-content-between-ld {
     justify-content: space-between !important;
   }
+  .justify-content-around-ld,
   .flex-justify-content-around-ld {
     justify-content: space-around !important;
   }
+  .justify-content-evenly-ld,
   .flex-justify-content-evenly-ld {
     justify-content: space-evenly !important;
   }
+  .justify-content-stretch-ld,
   .flex-justify-content-stretch-ld {
     justify-content: stretch !important;
   }
+  .justify-content-inherit-ld,
   .flex-justify-content-inherit-ld {
     justify-content: inherit !important;
   }
+  .justify-content-initial-ld,
   .flex-justify-content-initial-ld {
     justify-content: initial !important;
   }
+  .justify-content-revert-ld,
   .flex-justify-content-revert-ld {
     justify-content: revert !important;
   }
+  .justify-content-unset-ld,
   .flex-justify-content-unset-ld {
     justify-content: unset !important;
   }
+  .justify-center-ld,
   .flex-justify-center-ld {
     justify-content: center !important;
   }
+  .justify-center-safe-ld,
   .flex-justify-center-safe-ld {
     justify-content: safe center !important;
   }
+  .justify-center-unsafe-ld,
   .flex-justify-center-unsafe-ld {
     justify-content: unsafe center !important;
   }
+  .justify-start-ld,
   .flex-justify-start-ld {
     justify-content: flex-start !important;
   }
+  .justify-end-ld,
   .flex-justify-end-ld {
     justify-content: flex-end !important;
   }
+  .justify-left-ld,
   .flex-justify-left-ld {
     justify-content: left !important;
   }
+  .justify-right-ld,
   .flex-justify-right-ld {
     justify-content: right !important;
   }
+  .justify-normal-ld,
   .flex-justify-normal-ld {
     justify-content: normal !important;
   }
+  .justify-between-ld,
   .flex-justify-between-ld {
     justify-content: space-between !important;
   }
+  .justify-around-ld,
   .flex-justify-around-ld {
     justify-content: space-around !important;
   }
+  .justify-evenly-ld,
   .flex-justify-evenly-ld {
     justify-content: space-evenly !important;
   }
+  .justify-stretch-ld,
   .flex-justify-stretch-ld {
     justify-content: stretch !important;
   }
+  .justify-inherit-ld,
   .flex-justify-inherit-ld {
     justify-content: inherit !important;
   }
+  .justify-initial-ld,
   .flex-justify-initial-ld {
     justify-content: initial !important;
   }
+  .justify-revert-ld,
   .flex-justify-revert-ld {
     justify-content: revert !important;
   }
+  .justify-unset-ld,
   .flex-justify-unset-ld {
     justify-content: unset !important;
   }
@@ -4273,372 +4888,495 @@ body {
     align-items: center !important;
     justify-content: center !important;
   }
+  .align-normal-md,
   .flex-align-normal-md {
     align-items: normal !important;
   }
+  .align-stretch-md,
   .flex-align-stretch-md {
     align-items: stretch !important;
   }
+  .align-start-md,
   .flex-align-start-md {
     align-items: flex-start !important;
   }
+  .align-end-md,
   .flex-align-end-md {
     align-items: flex-end !important;
   }
+  .align-baseline-md,
   .flex-align-baseline-md {
     align-items: baseline !important;
   }
+  .align-baseline-first-md,
   .flex-align-baseline-first-md {
     align-items: first baseline !important;
   }
+  .align-baseline-last-md,
   .flex-align-baseline-last-md {
     align-items: last baseline !important;
   }
+  .align-center-md,
   .flex-align-center-md {
     align-items: center !important;
   }
+  .align-center-safe-md,
   .flex-align-center-safe-md {
     align-items: safe center !important;
   }
+  .align-center-unsafe-md,
   .flex-align-center-unsafe-md {
     align-items: unsafe center !important;
   }
+  .align-inherit-md,
   .flex-align-inherit-md {
     align-items: inherit !important;
   }
+  .align-initial-md,
   .flex-align-initial-md {
     align-items: initial !important;
   }
+  .align-revert-md,
   .flex-align-revert-md {
     align-items: revert !important;
   }
+  .align-unset-md,
   .flex-align-unset-md {
     align-items: unset !important;
   }
+  .align-items-normal-md,
   .flex-align-items-normal-md {
     align-items: normal !important;
   }
+  .align-items-stretch-md,
   .flex-align-items-stretch-md {
     align-items: stretch !important;
   }
+  .align-items-start-md,
   .flex-align-items-start-md {
     align-items: flex-start !important;
   }
+  .align-items-end-md,
   .flex-align-items-end-md {
     align-items: flex-end !important;
   }
+  .align-items-baseline-md,
   .flex-align-items-baseline-md {
     align-items: baseline !important;
   }
+  .align-items-baseline-first-md,
   .flex-align-items-baseline-first-md {
     align-items: first baseline !important;
   }
+  .align-items-baseline-last-md,
   .flex-align-items-baseline-last-md {
     align-items: last baseline !important;
   }
+  .align-items-center-md,
   .flex-align-items-center-md {
     align-items: center !important;
   }
+  .align-items-center-safe-md,
   .flex-align-items-center-safe-md {
     align-items: safe center !important;
   }
+  .align-items-center-unsafe-md,
   .flex-align-items-center-unsafe-md {
     align-items: unsafe center !important;
   }
+  .align-items-inherit-md,
   .flex-align-items-inherit-md {
     align-items: inherit !important;
   }
+  .align-items-initial-md,
   .flex-align-items-initial-md {
     align-items: initial !important;
   }
+  .align-items-revert-md,
   .flex-align-items-revert-md {
     align-items: revert !important;
   }
+  .align-items-unset-md,
   .flex-align-items-unset-md {
     align-items: unset !important;
   }
+  .align-self-auto-md,
   .flex-align-self-auto-md {
     align-self: auto !important;
   }
+  .align-self-normal-md,
   .flex-align-self-normal-md {
     align-self: normal !important;
   }
+  .align-self-start-md,
   .flex-align-self-start-md {
     align-self: flex-start !important;
   }
+  .align-self-end-md,
   .flex-align-self-end-md {
     align-self: flex-end !important;
   }
+  .align-self-center-md,
   .flex-align-self-center-md {
     align-self: center !important;
   }
+  .align-self-center-safe-md,
   .flex-align-self-center-safe-md {
     align-self: safe center !important;
   }
+  .align-self-center-unsafe-md,
   .flex-align-self-center-unsafe-md {
     align-self: unsafe center !important;
   }
+  .align-self-baseline-md,
   .flex-align-self-baseline-md {
     align-self: baseline !important;
   }
+  .align-self-baseline-first-md,
   .flex-align-self-baseline-first-md {
     align-self: first baseline !important;
   }
+  .align-self-baseline-last-md,
   .flex-align-self-baseline-last-md {
     align-self: last baseline !important;
   }
+  .align-self-stretch-md,
   .flex-align-self-stretch-md {
     align-self: stretch !important;
   }
+  .align-self-inherit-md,
   .flex-align-self-inherit-md {
     align-self: inherit !important;
   }
+  .align-self-initial-md,
   .flex-align-self-initial-md {
     align-self: initial !important;
   }
+  .align-self-revert-md,
   .flex-align-self-revert-md {
     align-self: revert !important;
   }
+  .align-self-unset-md,
   .flex-align-self-unset-md {
     align-self: unset !important;
   }
+  .align-content-normal-md,
   .flex-align-content-normal-md {
     align-content: normal !important;
   }
+  .align-content-start-md,
   .flex-align-content-start-md {
     align-content: flex-start !important;
   }
+  .align-content-end-md,
   .flex-align-content-end-md {
     align-content: flex-end !important;
   }
+  .align-content-baseline-md,
   .flex-align-content-baseline-md {
     align-content: baseline !important;
   }
+  .align-content-baseline-first-md,
   .flex-align-content-baseline-first-md {
     align-content: first baseline !important;
   }
+  .align-content-baseline-last-md,
   .flex-align-content-baseline-last-md {
     align-content: last baseline !important;
   }
+  .align-content-between-md,
   .flex-align-content-between-md {
     align-content: space-between !important;
   }
+  .align-content-around-md,
   .flex-align-content-around-md {
     align-content: space-around !important;
   }
+  .align-content-evenly-md,
   .flex-align-content-evenly-md {
     align-content: space-evenly !important;
   }
+  .align-content-stretch-md,
   .flex-align-content-stretch-md {
     align-content: stretch !important;
   }
+  .align-content-center-md,
   .flex-align-content-center-md {
     align-content: center !important;
   }
+  .align-content-center-safe-md,
   .flex-align-content-center-safe-md {
     align-content: safe center !important;
   }
+  .align-content-center-unsafe-md,
   .flex-align-content-center-unsafe-md {
     align-content: unsafe center !important;
   }
+  .align-content-inherit-md,
   .flex-align-content-inherit-md {
     align-content: inherit !important;
   }
+  .align-content-initial-md,
   .flex-align-content-initial-md {
     align-content: initial !important;
   }
+  .align-content-revert-md,
   .flex-align-content-revert-md {
     align-content: revert !important;
   }
+  .align-content-unset-md,
   .flex-align-content-unset-md {
     align-content: unset !important;
   }
+  .justify-items-normal-md,
   .flex-justify-items-normal-md {
     justify-items: normal !important;
   }
+  .justify-items-stretch-md,
   .flex-justify-items-stretch-md {
     justify-items: stretch !important;
   }
+  .justify-items-start-md,
   .flex-justify-items-start-md {
     justify-items: flex-start !important;
   }
+  .justify-items-end-md,
   .flex-justify-items-end-md {
     justify-items: flex-end !important;
   }
+  .justify-items-left-md,
   .flex-justify-items-left-md {
     justify-items: left !important;
   }
+  .justify-items-right-md,
   .flex-justify-items-right-md {
     justify-items: right !important;
   }
+  .justify-items-baseline-md,
   .flex-justify-items-baseline-md {
     justify-items: baseline !important;
   }
+  .justify-items-baseline-first-md,
   .flex-justify-items-baseline-first-md {
     justify-items: first baseline !important;
   }
+  .justify-items-baseline-last-md,
   .flex-justify-items-baseline-last-md {
     justify-items: last baseline !important;
   }
+  .justify-items-center-md,
   .flex-justify-items-center-md {
     justify-items: center !important;
   }
+  .justify-items-center-safe-md,
   .flex-justify-items-center-safe-md {
     justify-items: safe center !important;
   }
+  .justify-items-center-unsafe-md,
   .flex-justify-items-center-unsafe-md {
     justify-items: unsafe center !important;
   }
+  .justify-items-inherit-md,
   .flex-justify-items-inherit-md {
     justify-items: inherit !important;
   }
+  .justify-items-initial-md,
   .flex-justify-items-initial-md {
     justify-items: initial !important;
   }
+  .justify-items-revert-md,
   .flex-justify-items-revert-md {
     justify-items: revert !important;
   }
+  .justify-items-unset-md,
   .flex-justify-items-unset-md {
     justify-items: unset !important;
   }
+  .justify-self-inherit-md,
   .flex-justify-self-inherit-md {
     justify-self: inherit !important;
   }
+  .justify-self-initial-md,
   .flex-justify-self-initial-md {
     justify-self: initial !important;
   }
+  .justify-self-revert-md,
   .flex-justify-self-revert-md {
     justify-self: revert !important;
   }
+  .justify-self-unset-md,
   .flex-justify-self-unset-md {
     justify-self: unset !important;
   }
+  .justify-self-auto-md,
   .flex-justify-self-auto-md {
     justify-self: auto !important;
   }
+  .justify-self-normal-md,
   .flex-justify-self-normal-md {
     justify-self: normal !important;
   }
+  .justify-self-start-md,
   .flex-justify-self-start-md {
     justify-self: flex-start !important;
   }
+  .justify-self-end-md,
   .flex-justify-self-end-md {
     justify-self: flex-end !important;
   }
+  .justify-self-center-md,
   .flex-justify-self-center-md {
     justify-self: center !important;
   }
+  .justify-self-stretch-md,
   .flex-justify-self-stretch-md {
     justify-self: stretch !important;
   }
+  .justify-self-baseline-md,
   .flex-justify-self-baseline-md {
     justify-self: baseline !important;
   }
+  .justify-self-baseline-first-md,
   .flex-justify-self-baseline-first-md {
     justify-self: first baseline !important;
   }
+  .justify-self-baseline-last-md,
   .flex-justify-self-baseline-last-md {
     justify-self: last baseline !important;
   }
+  .justify-self-left-md,
   .flex-justify-self-left-md {
     justify-self: left !important;
   }
+  .justify-self-right-md,
   .flex-justify-self-right-md {
     justify-self: right !important;
   }
+  .justify-content-center-md,
   .flex-justify-content-center-md {
     justify-content: center !important;
   }
+  .justify-content-center-safe-md,
   .flex-justify-content-center-safe-md {
     justify-content: safe center !important;
   }
+  .justify-content-center-unsafe-md,
   .flex-justify-content-center-unsafe-md {
     justify-content: unsafe center !important;
   }
+  .justify-content-start-md,
   .flex-justify-content-start-md {
     justify-content: flex-start !important;
   }
+  .justify-content-end-md,
   .flex-justify-content-end-md {
     justify-content: flex-end !important;
   }
+  .justify-content-left-md,
   .flex-justify-content-left-md {
     justify-content: left !important;
   }
+  .justify-content-right-md,
   .flex-justify-content-right-md {
     justify-content: right !important;
   }
+  .justify-content-normal-md,
   .flex-justify-content-normal-md {
     justify-content: normal !important;
   }
+  .justify-content-between-md,
   .flex-justify-content-between-md {
     justify-content: space-between !important;
   }
+  .justify-content-around-md,
   .flex-justify-content-around-md {
     justify-content: space-around !important;
   }
+  .justify-content-evenly-md,
   .flex-justify-content-evenly-md {
     justify-content: space-evenly !important;
   }
+  .justify-content-stretch-md,
   .flex-justify-content-stretch-md {
     justify-content: stretch !important;
   }
+  .justify-content-inherit-md,
   .flex-justify-content-inherit-md {
     justify-content: inherit !important;
   }
+  .justify-content-initial-md,
   .flex-justify-content-initial-md {
     justify-content: initial !important;
   }
+  .justify-content-revert-md,
   .flex-justify-content-revert-md {
     justify-content: revert !important;
   }
+  .justify-content-unset-md,
   .flex-justify-content-unset-md {
     justify-content: unset !important;
   }
+  .justify-center-md,
   .flex-justify-center-md {
     justify-content: center !important;
   }
+  .justify-center-safe-md,
   .flex-justify-center-safe-md {
     justify-content: safe center !important;
   }
+  .justify-center-unsafe-md,
   .flex-justify-center-unsafe-md {
     justify-content: unsafe center !important;
   }
+  .justify-start-md,
   .flex-justify-start-md {
     justify-content: flex-start !important;
   }
+  .justify-end-md,
   .flex-justify-end-md {
     justify-content: flex-end !important;
   }
+  .justify-left-md,
   .flex-justify-left-md {
     justify-content: left !important;
   }
+  .justify-right-md,
   .flex-justify-right-md {
     justify-content: right !important;
   }
+  .justify-normal-md,
   .flex-justify-normal-md {
     justify-content: normal !important;
   }
+  .justify-between-md,
   .flex-justify-between-md {
     justify-content: space-between !important;
   }
+  .justify-around-md,
   .flex-justify-around-md {
     justify-content: space-around !important;
   }
+  .justify-evenly-md,
   .flex-justify-evenly-md {
     justify-content: space-evenly !important;
   }
+  .justify-stretch-md,
   .flex-justify-stretch-md {
     justify-content: stretch !important;
   }
+  .justify-inherit-md,
   .flex-justify-inherit-md {
     justify-content: inherit !important;
   }
+  .justify-initial-md,
   .flex-justify-initial-md {
     justify-content: initial !important;
   }
+  .justify-revert-md,
   .flex-justify-revert-md {
     justify-content: revert !important;
   }
+  .justify-unset-md,
   .flex-justify-unset-md {
     justify-content: unset !important;
   }
@@ -4814,372 +5552,495 @@ body {
     align-items: center !important;
     justify-content: center !important;
   }
+  .align-normal-lg,
   .flex-align-normal-lg {
     align-items: normal !important;
   }
+  .align-stretch-lg,
   .flex-align-stretch-lg {
     align-items: stretch !important;
   }
+  .align-start-lg,
   .flex-align-start-lg {
     align-items: flex-start !important;
   }
+  .align-end-lg,
   .flex-align-end-lg {
     align-items: flex-end !important;
   }
+  .align-baseline-lg,
   .flex-align-baseline-lg {
     align-items: baseline !important;
   }
+  .align-baseline-first-lg,
   .flex-align-baseline-first-lg {
     align-items: first baseline !important;
   }
+  .align-baseline-last-lg,
   .flex-align-baseline-last-lg {
     align-items: last baseline !important;
   }
+  .align-center-lg,
   .flex-align-center-lg {
     align-items: center !important;
   }
+  .align-center-safe-lg,
   .flex-align-center-safe-lg {
     align-items: safe center !important;
   }
+  .align-center-unsafe-lg,
   .flex-align-center-unsafe-lg {
     align-items: unsafe center !important;
   }
+  .align-inherit-lg,
   .flex-align-inherit-lg {
     align-items: inherit !important;
   }
+  .align-initial-lg,
   .flex-align-initial-lg {
     align-items: initial !important;
   }
+  .align-revert-lg,
   .flex-align-revert-lg {
     align-items: revert !important;
   }
+  .align-unset-lg,
   .flex-align-unset-lg {
     align-items: unset !important;
   }
+  .align-items-normal-lg,
   .flex-align-items-normal-lg {
     align-items: normal !important;
   }
+  .align-items-stretch-lg,
   .flex-align-items-stretch-lg {
     align-items: stretch !important;
   }
+  .align-items-start-lg,
   .flex-align-items-start-lg {
     align-items: flex-start !important;
   }
+  .align-items-end-lg,
   .flex-align-items-end-lg {
     align-items: flex-end !important;
   }
+  .align-items-baseline-lg,
   .flex-align-items-baseline-lg {
     align-items: baseline !important;
   }
+  .align-items-baseline-first-lg,
   .flex-align-items-baseline-first-lg {
     align-items: first baseline !important;
   }
+  .align-items-baseline-last-lg,
   .flex-align-items-baseline-last-lg {
     align-items: last baseline !important;
   }
+  .align-items-center-lg,
   .flex-align-items-center-lg {
     align-items: center !important;
   }
+  .align-items-center-safe-lg,
   .flex-align-items-center-safe-lg {
     align-items: safe center !important;
   }
+  .align-items-center-unsafe-lg,
   .flex-align-items-center-unsafe-lg {
     align-items: unsafe center !important;
   }
+  .align-items-inherit-lg,
   .flex-align-items-inherit-lg {
     align-items: inherit !important;
   }
+  .align-items-initial-lg,
   .flex-align-items-initial-lg {
     align-items: initial !important;
   }
+  .align-items-revert-lg,
   .flex-align-items-revert-lg {
     align-items: revert !important;
   }
+  .align-items-unset-lg,
   .flex-align-items-unset-lg {
     align-items: unset !important;
   }
+  .align-self-auto-lg,
   .flex-align-self-auto-lg {
     align-self: auto !important;
   }
+  .align-self-normal-lg,
   .flex-align-self-normal-lg {
     align-self: normal !important;
   }
+  .align-self-start-lg,
   .flex-align-self-start-lg {
     align-self: flex-start !important;
   }
+  .align-self-end-lg,
   .flex-align-self-end-lg {
     align-self: flex-end !important;
   }
+  .align-self-center-lg,
   .flex-align-self-center-lg {
     align-self: center !important;
   }
+  .align-self-center-safe-lg,
   .flex-align-self-center-safe-lg {
     align-self: safe center !important;
   }
+  .align-self-center-unsafe-lg,
   .flex-align-self-center-unsafe-lg {
     align-self: unsafe center !important;
   }
+  .align-self-baseline-lg,
   .flex-align-self-baseline-lg {
     align-self: baseline !important;
   }
+  .align-self-baseline-first-lg,
   .flex-align-self-baseline-first-lg {
     align-self: first baseline !important;
   }
+  .align-self-baseline-last-lg,
   .flex-align-self-baseline-last-lg {
     align-self: last baseline !important;
   }
+  .align-self-stretch-lg,
   .flex-align-self-stretch-lg {
     align-self: stretch !important;
   }
+  .align-self-inherit-lg,
   .flex-align-self-inherit-lg {
     align-self: inherit !important;
   }
+  .align-self-initial-lg,
   .flex-align-self-initial-lg {
     align-self: initial !important;
   }
+  .align-self-revert-lg,
   .flex-align-self-revert-lg {
     align-self: revert !important;
   }
+  .align-self-unset-lg,
   .flex-align-self-unset-lg {
     align-self: unset !important;
   }
+  .align-content-normal-lg,
   .flex-align-content-normal-lg {
     align-content: normal !important;
   }
+  .align-content-start-lg,
   .flex-align-content-start-lg {
     align-content: flex-start !important;
   }
+  .align-content-end-lg,
   .flex-align-content-end-lg {
     align-content: flex-end !important;
   }
+  .align-content-baseline-lg,
   .flex-align-content-baseline-lg {
     align-content: baseline !important;
   }
+  .align-content-baseline-first-lg,
   .flex-align-content-baseline-first-lg {
     align-content: first baseline !important;
   }
+  .align-content-baseline-last-lg,
   .flex-align-content-baseline-last-lg {
     align-content: last baseline !important;
   }
+  .align-content-between-lg,
   .flex-align-content-between-lg {
     align-content: space-between !important;
   }
+  .align-content-around-lg,
   .flex-align-content-around-lg {
     align-content: space-around !important;
   }
+  .align-content-evenly-lg,
   .flex-align-content-evenly-lg {
     align-content: space-evenly !important;
   }
+  .align-content-stretch-lg,
   .flex-align-content-stretch-lg {
     align-content: stretch !important;
   }
+  .align-content-center-lg,
   .flex-align-content-center-lg {
     align-content: center !important;
   }
+  .align-content-center-safe-lg,
   .flex-align-content-center-safe-lg {
     align-content: safe center !important;
   }
+  .align-content-center-unsafe-lg,
   .flex-align-content-center-unsafe-lg {
     align-content: unsafe center !important;
   }
+  .align-content-inherit-lg,
   .flex-align-content-inherit-lg {
     align-content: inherit !important;
   }
+  .align-content-initial-lg,
   .flex-align-content-initial-lg {
     align-content: initial !important;
   }
+  .align-content-revert-lg,
   .flex-align-content-revert-lg {
     align-content: revert !important;
   }
+  .align-content-unset-lg,
   .flex-align-content-unset-lg {
     align-content: unset !important;
   }
+  .justify-items-normal-lg,
   .flex-justify-items-normal-lg {
     justify-items: normal !important;
   }
+  .justify-items-stretch-lg,
   .flex-justify-items-stretch-lg {
     justify-items: stretch !important;
   }
+  .justify-items-start-lg,
   .flex-justify-items-start-lg {
     justify-items: flex-start !important;
   }
+  .justify-items-end-lg,
   .flex-justify-items-end-lg {
     justify-items: flex-end !important;
   }
+  .justify-items-left-lg,
   .flex-justify-items-left-lg {
     justify-items: left !important;
   }
+  .justify-items-right-lg,
   .flex-justify-items-right-lg {
     justify-items: right !important;
   }
+  .justify-items-baseline-lg,
   .flex-justify-items-baseline-lg {
     justify-items: baseline !important;
   }
+  .justify-items-baseline-first-lg,
   .flex-justify-items-baseline-first-lg {
     justify-items: first baseline !important;
   }
+  .justify-items-baseline-last-lg,
   .flex-justify-items-baseline-last-lg {
     justify-items: last baseline !important;
   }
+  .justify-items-center-lg,
   .flex-justify-items-center-lg {
     justify-items: center !important;
   }
+  .justify-items-center-safe-lg,
   .flex-justify-items-center-safe-lg {
     justify-items: safe center !important;
   }
+  .justify-items-center-unsafe-lg,
   .flex-justify-items-center-unsafe-lg {
     justify-items: unsafe center !important;
   }
+  .justify-items-inherit-lg,
   .flex-justify-items-inherit-lg {
     justify-items: inherit !important;
   }
+  .justify-items-initial-lg,
   .flex-justify-items-initial-lg {
     justify-items: initial !important;
   }
+  .justify-items-revert-lg,
   .flex-justify-items-revert-lg {
     justify-items: revert !important;
   }
+  .justify-items-unset-lg,
   .flex-justify-items-unset-lg {
     justify-items: unset !important;
   }
+  .justify-self-inherit-lg,
   .flex-justify-self-inherit-lg {
     justify-self: inherit !important;
   }
+  .justify-self-initial-lg,
   .flex-justify-self-initial-lg {
     justify-self: initial !important;
   }
+  .justify-self-revert-lg,
   .flex-justify-self-revert-lg {
     justify-self: revert !important;
   }
+  .justify-self-unset-lg,
   .flex-justify-self-unset-lg {
     justify-self: unset !important;
   }
+  .justify-self-auto-lg,
   .flex-justify-self-auto-lg {
     justify-self: auto !important;
   }
+  .justify-self-normal-lg,
   .flex-justify-self-normal-lg {
     justify-self: normal !important;
   }
+  .justify-self-start-lg,
   .flex-justify-self-start-lg {
     justify-self: flex-start !important;
   }
+  .justify-self-end-lg,
   .flex-justify-self-end-lg {
     justify-self: flex-end !important;
   }
+  .justify-self-center-lg,
   .flex-justify-self-center-lg {
     justify-self: center !important;
   }
+  .justify-self-stretch-lg,
   .flex-justify-self-stretch-lg {
     justify-self: stretch !important;
   }
+  .justify-self-baseline-lg,
   .flex-justify-self-baseline-lg {
     justify-self: baseline !important;
   }
+  .justify-self-baseline-first-lg,
   .flex-justify-self-baseline-first-lg {
     justify-self: first baseline !important;
   }
+  .justify-self-baseline-last-lg,
   .flex-justify-self-baseline-last-lg {
     justify-self: last baseline !important;
   }
+  .justify-self-left-lg,
   .flex-justify-self-left-lg {
     justify-self: left !important;
   }
+  .justify-self-right-lg,
   .flex-justify-self-right-lg {
     justify-self: right !important;
   }
+  .justify-content-center-lg,
   .flex-justify-content-center-lg {
     justify-content: center !important;
   }
+  .justify-content-center-safe-lg,
   .flex-justify-content-center-safe-lg {
     justify-content: safe center !important;
   }
+  .justify-content-center-unsafe-lg,
   .flex-justify-content-center-unsafe-lg {
     justify-content: unsafe center !important;
   }
+  .justify-content-start-lg,
   .flex-justify-content-start-lg {
     justify-content: flex-start !important;
   }
+  .justify-content-end-lg,
   .flex-justify-content-end-lg {
     justify-content: flex-end !important;
   }
+  .justify-content-left-lg,
   .flex-justify-content-left-lg {
     justify-content: left !important;
   }
+  .justify-content-right-lg,
   .flex-justify-content-right-lg {
     justify-content: right !important;
   }
+  .justify-content-normal-lg,
   .flex-justify-content-normal-lg {
     justify-content: normal !important;
   }
+  .justify-content-between-lg,
   .flex-justify-content-between-lg {
     justify-content: space-between !important;
   }
+  .justify-content-around-lg,
   .flex-justify-content-around-lg {
     justify-content: space-around !important;
   }
+  .justify-content-evenly-lg,
   .flex-justify-content-evenly-lg {
     justify-content: space-evenly !important;
   }
+  .justify-content-stretch-lg,
   .flex-justify-content-stretch-lg {
     justify-content: stretch !important;
   }
+  .justify-content-inherit-lg,
   .flex-justify-content-inherit-lg {
     justify-content: inherit !important;
   }
+  .justify-content-initial-lg,
   .flex-justify-content-initial-lg {
     justify-content: initial !important;
   }
+  .justify-content-revert-lg,
   .flex-justify-content-revert-lg {
     justify-content: revert !important;
   }
+  .justify-content-unset-lg,
   .flex-justify-content-unset-lg {
     justify-content: unset !important;
   }
+  .justify-center-lg,
   .flex-justify-center-lg {
     justify-content: center !important;
   }
+  .justify-center-safe-lg,
   .flex-justify-center-safe-lg {
     justify-content: safe center !important;
   }
+  .justify-center-unsafe-lg,
   .flex-justify-center-unsafe-lg {
     justify-content: unsafe center !important;
   }
+  .justify-start-lg,
   .flex-justify-start-lg {
     justify-content: flex-start !important;
   }
+  .justify-end-lg,
   .flex-justify-end-lg {
     justify-content: flex-end !important;
   }
+  .justify-left-lg,
   .flex-justify-left-lg {
     justify-content: left !important;
   }
+  .justify-right-lg,
   .flex-justify-right-lg {
     justify-content: right !important;
   }
+  .justify-normal-lg,
   .flex-justify-normal-lg {
     justify-content: normal !important;
   }
+  .justify-between-lg,
   .flex-justify-between-lg {
     justify-content: space-between !important;
   }
+  .justify-around-lg,
   .flex-justify-around-lg {
     justify-content: space-around !important;
   }
+  .justify-evenly-lg,
   .flex-justify-evenly-lg {
     justify-content: space-evenly !important;
   }
+  .justify-stretch-lg,
   .flex-justify-stretch-lg {
     justify-content: stretch !important;
   }
+  .justify-inherit-lg,
   .flex-justify-inherit-lg {
     justify-content: inherit !important;
   }
+  .justify-initial-lg,
   .flex-justify-initial-lg {
     justify-content: initial !important;
   }
+  .justify-revert-lg,
   .flex-justify-revert-lg {
     justify-content: revert !important;
   }
+  .justify-unset-lg,
   .flex-justify-unset-lg {
     justify-content: unset !important;
   }
@@ -5355,372 +6216,495 @@ body {
     align-items: center !important;
     justify-content: center !important;
   }
+  .align-normal-xl,
   .flex-align-normal-xl {
     align-items: normal !important;
   }
+  .align-stretch-xl,
   .flex-align-stretch-xl {
     align-items: stretch !important;
   }
+  .align-start-xl,
   .flex-align-start-xl {
     align-items: flex-start !important;
   }
+  .align-end-xl,
   .flex-align-end-xl {
     align-items: flex-end !important;
   }
+  .align-baseline-xl,
   .flex-align-baseline-xl {
     align-items: baseline !important;
   }
+  .align-baseline-first-xl,
   .flex-align-baseline-first-xl {
     align-items: first baseline !important;
   }
+  .align-baseline-last-xl,
   .flex-align-baseline-last-xl {
     align-items: last baseline !important;
   }
+  .align-center-xl,
   .flex-align-center-xl {
     align-items: center !important;
   }
+  .align-center-safe-xl,
   .flex-align-center-safe-xl {
     align-items: safe center !important;
   }
+  .align-center-unsafe-xl,
   .flex-align-center-unsafe-xl {
     align-items: unsafe center !important;
   }
+  .align-inherit-xl,
   .flex-align-inherit-xl {
     align-items: inherit !important;
   }
+  .align-initial-xl,
   .flex-align-initial-xl {
     align-items: initial !important;
   }
+  .align-revert-xl,
   .flex-align-revert-xl {
     align-items: revert !important;
   }
+  .align-unset-xl,
   .flex-align-unset-xl {
     align-items: unset !important;
   }
+  .align-items-normal-xl,
   .flex-align-items-normal-xl {
     align-items: normal !important;
   }
+  .align-items-stretch-xl,
   .flex-align-items-stretch-xl {
     align-items: stretch !important;
   }
+  .align-items-start-xl,
   .flex-align-items-start-xl {
     align-items: flex-start !important;
   }
+  .align-items-end-xl,
   .flex-align-items-end-xl {
     align-items: flex-end !important;
   }
+  .align-items-baseline-xl,
   .flex-align-items-baseline-xl {
     align-items: baseline !important;
   }
+  .align-items-baseline-first-xl,
   .flex-align-items-baseline-first-xl {
     align-items: first baseline !important;
   }
+  .align-items-baseline-last-xl,
   .flex-align-items-baseline-last-xl {
     align-items: last baseline !important;
   }
+  .align-items-center-xl,
   .flex-align-items-center-xl {
     align-items: center !important;
   }
+  .align-items-center-safe-xl,
   .flex-align-items-center-safe-xl {
     align-items: safe center !important;
   }
+  .align-items-center-unsafe-xl,
   .flex-align-items-center-unsafe-xl {
     align-items: unsafe center !important;
   }
+  .align-items-inherit-xl,
   .flex-align-items-inherit-xl {
     align-items: inherit !important;
   }
+  .align-items-initial-xl,
   .flex-align-items-initial-xl {
     align-items: initial !important;
   }
+  .align-items-revert-xl,
   .flex-align-items-revert-xl {
     align-items: revert !important;
   }
+  .align-items-unset-xl,
   .flex-align-items-unset-xl {
     align-items: unset !important;
   }
+  .align-self-auto-xl,
   .flex-align-self-auto-xl {
     align-self: auto !important;
   }
+  .align-self-normal-xl,
   .flex-align-self-normal-xl {
     align-self: normal !important;
   }
+  .align-self-start-xl,
   .flex-align-self-start-xl {
     align-self: flex-start !important;
   }
+  .align-self-end-xl,
   .flex-align-self-end-xl {
     align-self: flex-end !important;
   }
+  .align-self-center-xl,
   .flex-align-self-center-xl {
     align-self: center !important;
   }
+  .align-self-center-safe-xl,
   .flex-align-self-center-safe-xl {
     align-self: safe center !important;
   }
+  .align-self-center-unsafe-xl,
   .flex-align-self-center-unsafe-xl {
     align-self: unsafe center !important;
   }
+  .align-self-baseline-xl,
   .flex-align-self-baseline-xl {
     align-self: baseline !important;
   }
+  .align-self-baseline-first-xl,
   .flex-align-self-baseline-first-xl {
     align-self: first baseline !important;
   }
+  .align-self-baseline-last-xl,
   .flex-align-self-baseline-last-xl {
     align-self: last baseline !important;
   }
+  .align-self-stretch-xl,
   .flex-align-self-stretch-xl {
     align-self: stretch !important;
   }
+  .align-self-inherit-xl,
   .flex-align-self-inherit-xl {
     align-self: inherit !important;
   }
+  .align-self-initial-xl,
   .flex-align-self-initial-xl {
     align-self: initial !important;
   }
+  .align-self-revert-xl,
   .flex-align-self-revert-xl {
     align-self: revert !important;
   }
+  .align-self-unset-xl,
   .flex-align-self-unset-xl {
     align-self: unset !important;
   }
+  .align-content-normal-xl,
   .flex-align-content-normal-xl {
     align-content: normal !important;
   }
+  .align-content-start-xl,
   .flex-align-content-start-xl {
     align-content: flex-start !important;
   }
+  .align-content-end-xl,
   .flex-align-content-end-xl {
     align-content: flex-end !important;
   }
+  .align-content-baseline-xl,
   .flex-align-content-baseline-xl {
     align-content: baseline !important;
   }
+  .align-content-baseline-first-xl,
   .flex-align-content-baseline-first-xl {
     align-content: first baseline !important;
   }
+  .align-content-baseline-last-xl,
   .flex-align-content-baseline-last-xl {
     align-content: last baseline !important;
   }
+  .align-content-between-xl,
   .flex-align-content-between-xl {
     align-content: space-between !important;
   }
+  .align-content-around-xl,
   .flex-align-content-around-xl {
     align-content: space-around !important;
   }
+  .align-content-evenly-xl,
   .flex-align-content-evenly-xl {
     align-content: space-evenly !important;
   }
+  .align-content-stretch-xl,
   .flex-align-content-stretch-xl {
     align-content: stretch !important;
   }
+  .align-content-center-xl,
   .flex-align-content-center-xl {
     align-content: center !important;
   }
+  .align-content-center-safe-xl,
   .flex-align-content-center-safe-xl {
     align-content: safe center !important;
   }
+  .align-content-center-unsafe-xl,
   .flex-align-content-center-unsafe-xl {
     align-content: unsafe center !important;
   }
+  .align-content-inherit-xl,
   .flex-align-content-inherit-xl {
     align-content: inherit !important;
   }
+  .align-content-initial-xl,
   .flex-align-content-initial-xl {
     align-content: initial !important;
   }
+  .align-content-revert-xl,
   .flex-align-content-revert-xl {
     align-content: revert !important;
   }
+  .align-content-unset-xl,
   .flex-align-content-unset-xl {
     align-content: unset !important;
   }
+  .justify-items-normal-xl,
   .flex-justify-items-normal-xl {
     justify-items: normal !important;
   }
+  .justify-items-stretch-xl,
   .flex-justify-items-stretch-xl {
     justify-items: stretch !important;
   }
+  .justify-items-start-xl,
   .flex-justify-items-start-xl {
     justify-items: flex-start !important;
   }
+  .justify-items-end-xl,
   .flex-justify-items-end-xl {
     justify-items: flex-end !important;
   }
+  .justify-items-left-xl,
   .flex-justify-items-left-xl {
     justify-items: left !important;
   }
+  .justify-items-right-xl,
   .flex-justify-items-right-xl {
     justify-items: right !important;
   }
+  .justify-items-baseline-xl,
   .flex-justify-items-baseline-xl {
     justify-items: baseline !important;
   }
+  .justify-items-baseline-first-xl,
   .flex-justify-items-baseline-first-xl {
     justify-items: first baseline !important;
   }
+  .justify-items-baseline-last-xl,
   .flex-justify-items-baseline-last-xl {
     justify-items: last baseline !important;
   }
+  .justify-items-center-xl,
   .flex-justify-items-center-xl {
     justify-items: center !important;
   }
+  .justify-items-center-safe-xl,
   .flex-justify-items-center-safe-xl {
     justify-items: safe center !important;
   }
+  .justify-items-center-unsafe-xl,
   .flex-justify-items-center-unsafe-xl {
     justify-items: unsafe center !important;
   }
+  .justify-items-inherit-xl,
   .flex-justify-items-inherit-xl {
     justify-items: inherit !important;
   }
+  .justify-items-initial-xl,
   .flex-justify-items-initial-xl {
     justify-items: initial !important;
   }
+  .justify-items-revert-xl,
   .flex-justify-items-revert-xl {
     justify-items: revert !important;
   }
+  .justify-items-unset-xl,
   .flex-justify-items-unset-xl {
     justify-items: unset !important;
   }
+  .justify-self-inherit-xl,
   .flex-justify-self-inherit-xl {
     justify-self: inherit !important;
   }
+  .justify-self-initial-xl,
   .flex-justify-self-initial-xl {
     justify-self: initial !important;
   }
+  .justify-self-revert-xl,
   .flex-justify-self-revert-xl {
     justify-self: revert !important;
   }
+  .justify-self-unset-xl,
   .flex-justify-self-unset-xl {
     justify-self: unset !important;
   }
+  .justify-self-auto-xl,
   .flex-justify-self-auto-xl {
     justify-self: auto !important;
   }
+  .justify-self-normal-xl,
   .flex-justify-self-normal-xl {
     justify-self: normal !important;
   }
+  .justify-self-start-xl,
   .flex-justify-self-start-xl {
     justify-self: flex-start !important;
   }
+  .justify-self-end-xl,
   .flex-justify-self-end-xl {
     justify-self: flex-end !important;
   }
+  .justify-self-center-xl,
   .flex-justify-self-center-xl {
     justify-self: center !important;
   }
+  .justify-self-stretch-xl,
   .flex-justify-self-stretch-xl {
     justify-self: stretch !important;
   }
+  .justify-self-baseline-xl,
   .flex-justify-self-baseline-xl {
     justify-self: baseline !important;
   }
+  .justify-self-baseline-first-xl,
   .flex-justify-self-baseline-first-xl {
     justify-self: first baseline !important;
   }
+  .justify-self-baseline-last-xl,
   .flex-justify-self-baseline-last-xl {
     justify-self: last baseline !important;
   }
+  .justify-self-left-xl,
   .flex-justify-self-left-xl {
     justify-self: left !important;
   }
+  .justify-self-right-xl,
   .flex-justify-self-right-xl {
     justify-self: right !important;
   }
+  .justify-content-center-xl,
   .flex-justify-content-center-xl {
     justify-content: center !important;
   }
+  .justify-content-center-safe-xl,
   .flex-justify-content-center-safe-xl {
     justify-content: safe center !important;
   }
+  .justify-content-center-unsafe-xl,
   .flex-justify-content-center-unsafe-xl {
     justify-content: unsafe center !important;
   }
+  .justify-content-start-xl,
   .flex-justify-content-start-xl {
     justify-content: flex-start !important;
   }
+  .justify-content-end-xl,
   .flex-justify-content-end-xl {
     justify-content: flex-end !important;
   }
+  .justify-content-left-xl,
   .flex-justify-content-left-xl {
     justify-content: left !important;
   }
+  .justify-content-right-xl,
   .flex-justify-content-right-xl {
     justify-content: right !important;
   }
+  .justify-content-normal-xl,
   .flex-justify-content-normal-xl {
     justify-content: normal !important;
   }
+  .justify-content-between-xl,
   .flex-justify-content-between-xl {
     justify-content: space-between !important;
   }
+  .justify-content-around-xl,
   .flex-justify-content-around-xl {
     justify-content: space-around !important;
   }
+  .justify-content-evenly-xl,
   .flex-justify-content-evenly-xl {
     justify-content: space-evenly !important;
   }
+  .justify-content-stretch-xl,
   .flex-justify-content-stretch-xl {
     justify-content: stretch !important;
   }
+  .justify-content-inherit-xl,
   .flex-justify-content-inherit-xl {
     justify-content: inherit !important;
   }
+  .justify-content-initial-xl,
   .flex-justify-content-initial-xl {
     justify-content: initial !important;
   }
+  .justify-content-revert-xl,
   .flex-justify-content-revert-xl {
     justify-content: revert !important;
   }
+  .justify-content-unset-xl,
   .flex-justify-content-unset-xl {
     justify-content: unset !important;
   }
+  .justify-center-xl,
   .flex-justify-center-xl {
     justify-content: center !important;
   }
+  .justify-center-safe-xl,
   .flex-justify-center-safe-xl {
     justify-content: safe center !important;
   }
+  .justify-center-unsafe-xl,
   .flex-justify-center-unsafe-xl {
     justify-content: unsafe center !important;
   }
+  .justify-start-xl,
   .flex-justify-start-xl {
     justify-content: flex-start !important;
   }
+  .justify-end-xl,
   .flex-justify-end-xl {
     justify-content: flex-end !important;
   }
+  .justify-left-xl,
   .flex-justify-left-xl {
     justify-content: left !important;
   }
+  .justify-right-xl,
   .flex-justify-right-xl {
     justify-content: right !important;
   }
+  .justify-normal-xl,
   .flex-justify-normal-xl {
     justify-content: normal !important;
   }
+  .justify-between-xl,
   .flex-justify-between-xl {
     justify-content: space-between !important;
   }
+  .justify-around-xl,
   .flex-justify-around-xl {
     justify-content: space-around !important;
   }
+  .justify-evenly-xl,
   .flex-justify-evenly-xl {
     justify-content: space-evenly !important;
   }
+  .justify-stretch-xl,
   .flex-justify-stretch-xl {
     justify-content: stretch !important;
   }
+  .justify-inherit-xl,
   .flex-justify-inherit-xl {
     justify-content: inherit !important;
   }
+  .justify-initial-xl,
   .flex-justify-initial-xl {
     justify-content: initial !important;
   }
+  .justify-revert-xl,
   .flex-justify-revert-xl {
     justify-content: revert !important;
   }
+  .justify-unset-xl,
   .flex-justify-unset-xl {
     justify-content: unset !important;
   }
@@ -5896,372 +6880,495 @@ body {
     align-items: center !important;
     justify-content: center !important;
   }
+  .align-normal-xxl,
   .flex-align-normal-xxl {
     align-items: normal !important;
   }
+  .align-stretch-xxl,
   .flex-align-stretch-xxl {
     align-items: stretch !important;
   }
+  .align-start-xxl,
   .flex-align-start-xxl {
     align-items: flex-start !important;
   }
+  .align-end-xxl,
   .flex-align-end-xxl {
     align-items: flex-end !important;
   }
+  .align-baseline-xxl,
   .flex-align-baseline-xxl {
     align-items: baseline !important;
   }
+  .align-baseline-first-xxl,
   .flex-align-baseline-first-xxl {
     align-items: first baseline !important;
   }
+  .align-baseline-last-xxl,
   .flex-align-baseline-last-xxl {
     align-items: last baseline !important;
   }
+  .align-center-xxl,
   .flex-align-center-xxl {
     align-items: center !important;
   }
+  .align-center-safe-xxl,
   .flex-align-center-safe-xxl {
     align-items: safe center !important;
   }
+  .align-center-unsafe-xxl,
   .flex-align-center-unsafe-xxl {
     align-items: unsafe center !important;
   }
+  .align-inherit-xxl,
   .flex-align-inherit-xxl {
     align-items: inherit !important;
   }
+  .align-initial-xxl,
   .flex-align-initial-xxl {
     align-items: initial !important;
   }
+  .align-revert-xxl,
   .flex-align-revert-xxl {
     align-items: revert !important;
   }
+  .align-unset-xxl,
   .flex-align-unset-xxl {
     align-items: unset !important;
   }
+  .align-items-normal-xxl,
   .flex-align-items-normal-xxl {
     align-items: normal !important;
   }
+  .align-items-stretch-xxl,
   .flex-align-items-stretch-xxl {
     align-items: stretch !important;
   }
+  .align-items-start-xxl,
   .flex-align-items-start-xxl {
     align-items: flex-start !important;
   }
+  .align-items-end-xxl,
   .flex-align-items-end-xxl {
     align-items: flex-end !important;
   }
+  .align-items-baseline-xxl,
   .flex-align-items-baseline-xxl {
     align-items: baseline !important;
   }
+  .align-items-baseline-first-xxl,
   .flex-align-items-baseline-first-xxl {
     align-items: first baseline !important;
   }
+  .align-items-baseline-last-xxl,
   .flex-align-items-baseline-last-xxl {
     align-items: last baseline !important;
   }
+  .align-items-center-xxl,
   .flex-align-items-center-xxl {
     align-items: center !important;
   }
+  .align-items-center-safe-xxl,
   .flex-align-items-center-safe-xxl {
     align-items: safe center !important;
   }
+  .align-items-center-unsafe-xxl,
   .flex-align-items-center-unsafe-xxl {
     align-items: unsafe center !important;
   }
+  .align-items-inherit-xxl,
   .flex-align-items-inherit-xxl {
     align-items: inherit !important;
   }
+  .align-items-initial-xxl,
   .flex-align-items-initial-xxl {
     align-items: initial !important;
   }
+  .align-items-revert-xxl,
   .flex-align-items-revert-xxl {
     align-items: revert !important;
   }
+  .align-items-unset-xxl,
   .flex-align-items-unset-xxl {
     align-items: unset !important;
   }
+  .align-self-auto-xxl,
   .flex-align-self-auto-xxl {
     align-self: auto !important;
   }
+  .align-self-normal-xxl,
   .flex-align-self-normal-xxl {
     align-self: normal !important;
   }
+  .align-self-start-xxl,
   .flex-align-self-start-xxl {
     align-self: flex-start !important;
   }
+  .align-self-end-xxl,
   .flex-align-self-end-xxl {
     align-self: flex-end !important;
   }
+  .align-self-center-xxl,
   .flex-align-self-center-xxl {
     align-self: center !important;
   }
+  .align-self-center-safe-xxl,
   .flex-align-self-center-safe-xxl {
     align-self: safe center !important;
   }
+  .align-self-center-unsafe-xxl,
   .flex-align-self-center-unsafe-xxl {
     align-self: unsafe center !important;
   }
+  .align-self-baseline-xxl,
   .flex-align-self-baseline-xxl {
     align-self: baseline !important;
   }
+  .align-self-baseline-first-xxl,
   .flex-align-self-baseline-first-xxl {
     align-self: first baseline !important;
   }
+  .align-self-baseline-last-xxl,
   .flex-align-self-baseline-last-xxl {
     align-self: last baseline !important;
   }
+  .align-self-stretch-xxl,
   .flex-align-self-stretch-xxl {
     align-self: stretch !important;
   }
+  .align-self-inherit-xxl,
   .flex-align-self-inherit-xxl {
     align-self: inherit !important;
   }
+  .align-self-initial-xxl,
   .flex-align-self-initial-xxl {
     align-self: initial !important;
   }
+  .align-self-revert-xxl,
   .flex-align-self-revert-xxl {
     align-self: revert !important;
   }
+  .align-self-unset-xxl,
   .flex-align-self-unset-xxl {
     align-self: unset !important;
   }
+  .align-content-normal-xxl,
   .flex-align-content-normal-xxl {
     align-content: normal !important;
   }
+  .align-content-start-xxl,
   .flex-align-content-start-xxl {
     align-content: flex-start !important;
   }
+  .align-content-end-xxl,
   .flex-align-content-end-xxl {
     align-content: flex-end !important;
   }
+  .align-content-baseline-xxl,
   .flex-align-content-baseline-xxl {
     align-content: baseline !important;
   }
+  .align-content-baseline-first-xxl,
   .flex-align-content-baseline-first-xxl {
     align-content: first baseline !important;
   }
+  .align-content-baseline-last-xxl,
   .flex-align-content-baseline-last-xxl {
     align-content: last baseline !important;
   }
+  .align-content-between-xxl,
   .flex-align-content-between-xxl {
     align-content: space-between !important;
   }
+  .align-content-around-xxl,
   .flex-align-content-around-xxl {
     align-content: space-around !important;
   }
+  .align-content-evenly-xxl,
   .flex-align-content-evenly-xxl {
     align-content: space-evenly !important;
   }
+  .align-content-stretch-xxl,
   .flex-align-content-stretch-xxl {
     align-content: stretch !important;
   }
+  .align-content-center-xxl,
   .flex-align-content-center-xxl {
     align-content: center !important;
   }
+  .align-content-center-safe-xxl,
   .flex-align-content-center-safe-xxl {
     align-content: safe center !important;
   }
+  .align-content-center-unsafe-xxl,
   .flex-align-content-center-unsafe-xxl {
     align-content: unsafe center !important;
   }
+  .align-content-inherit-xxl,
   .flex-align-content-inherit-xxl {
     align-content: inherit !important;
   }
+  .align-content-initial-xxl,
   .flex-align-content-initial-xxl {
     align-content: initial !important;
   }
+  .align-content-revert-xxl,
   .flex-align-content-revert-xxl {
     align-content: revert !important;
   }
+  .align-content-unset-xxl,
   .flex-align-content-unset-xxl {
     align-content: unset !important;
   }
+  .justify-items-normal-xxl,
   .flex-justify-items-normal-xxl {
     justify-items: normal !important;
   }
+  .justify-items-stretch-xxl,
   .flex-justify-items-stretch-xxl {
     justify-items: stretch !important;
   }
+  .justify-items-start-xxl,
   .flex-justify-items-start-xxl {
     justify-items: flex-start !important;
   }
+  .justify-items-end-xxl,
   .flex-justify-items-end-xxl {
     justify-items: flex-end !important;
   }
+  .justify-items-left-xxl,
   .flex-justify-items-left-xxl {
     justify-items: left !important;
   }
+  .justify-items-right-xxl,
   .flex-justify-items-right-xxl {
     justify-items: right !important;
   }
+  .justify-items-baseline-xxl,
   .flex-justify-items-baseline-xxl {
     justify-items: baseline !important;
   }
+  .justify-items-baseline-first-xxl,
   .flex-justify-items-baseline-first-xxl {
     justify-items: first baseline !important;
   }
+  .justify-items-baseline-last-xxl,
   .flex-justify-items-baseline-last-xxl {
     justify-items: last baseline !important;
   }
+  .justify-items-center-xxl,
   .flex-justify-items-center-xxl {
     justify-items: center !important;
   }
+  .justify-items-center-safe-xxl,
   .flex-justify-items-center-safe-xxl {
     justify-items: safe center !important;
   }
+  .justify-items-center-unsafe-xxl,
   .flex-justify-items-center-unsafe-xxl {
     justify-items: unsafe center !important;
   }
+  .justify-items-inherit-xxl,
   .flex-justify-items-inherit-xxl {
     justify-items: inherit !important;
   }
+  .justify-items-initial-xxl,
   .flex-justify-items-initial-xxl {
     justify-items: initial !important;
   }
+  .justify-items-revert-xxl,
   .flex-justify-items-revert-xxl {
     justify-items: revert !important;
   }
+  .justify-items-unset-xxl,
   .flex-justify-items-unset-xxl {
     justify-items: unset !important;
   }
+  .justify-self-inherit-xxl,
   .flex-justify-self-inherit-xxl {
     justify-self: inherit !important;
   }
+  .justify-self-initial-xxl,
   .flex-justify-self-initial-xxl {
     justify-self: initial !important;
   }
+  .justify-self-revert-xxl,
   .flex-justify-self-revert-xxl {
     justify-self: revert !important;
   }
+  .justify-self-unset-xxl,
   .flex-justify-self-unset-xxl {
     justify-self: unset !important;
   }
+  .justify-self-auto-xxl,
   .flex-justify-self-auto-xxl {
     justify-self: auto !important;
   }
+  .justify-self-normal-xxl,
   .flex-justify-self-normal-xxl {
     justify-self: normal !important;
   }
+  .justify-self-start-xxl,
   .flex-justify-self-start-xxl {
     justify-self: flex-start !important;
   }
+  .justify-self-end-xxl,
   .flex-justify-self-end-xxl {
     justify-self: flex-end !important;
   }
+  .justify-self-center-xxl,
   .flex-justify-self-center-xxl {
     justify-self: center !important;
   }
+  .justify-self-stretch-xxl,
   .flex-justify-self-stretch-xxl {
     justify-self: stretch !important;
   }
+  .justify-self-baseline-xxl,
   .flex-justify-self-baseline-xxl {
     justify-self: baseline !important;
   }
+  .justify-self-baseline-first-xxl,
   .flex-justify-self-baseline-first-xxl {
     justify-self: first baseline !important;
   }
+  .justify-self-baseline-last-xxl,
   .flex-justify-self-baseline-last-xxl {
     justify-self: last baseline !important;
   }
+  .justify-self-left-xxl,
   .flex-justify-self-left-xxl {
     justify-self: left !important;
   }
+  .justify-self-right-xxl,
   .flex-justify-self-right-xxl {
     justify-self: right !important;
   }
+  .justify-content-center-xxl,
   .flex-justify-content-center-xxl {
     justify-content: center !important;
   }
+  .justify-content-center-safe-xxl,
   .flex-justify-content-center-safe-xxl {
     justify-content: safe center !important;
   }
+  .justify-content-center-unsafe-xxl,
   .flex-justify-content-center-unsafe-xxl {
     justify-content: unsafe center !important;
   }
+  .justify-content-start-xxl,
   .flex-justify-content-start-xxl {
     justify-content: flex-start !important;
   }
+  .justify-content-end-xxl,
   .flex-justify-content-end-xxl {
     justify-content: flex-end !important;
   }
+  .justify-content-left-xxl,
   .flex-justify-content-left-xxl {
     justify-content: left !important;
   }
+  .justify-content-right-xxl,
   .flex-justify-content-right-xxl {
     justify-content: right !important;
   }
+  .justify-content-normal-xxl,
   .flex-justify-content-normal-xxl {
     justify-content: normal !important;
   }
+  .justify-content-between-xxl,
   .flex-justify-content-between-xxl {
     justify-content: space-between !important;
   }
+  .justify-content-around-xxl,
   .flex-justify-content-around-xxl {
     justify-content: space-around !important;
   }
+  .justify-content-evenly-xxl,
   .flex-justify-content-evenly-xxl {
     justify-content: space-evenly !important;
   }
+  .justify-content-stretch-xxl,
   .flex-justify-content-stretch-xxl {
     justify-content: stretch !important;
   }
+  .justify-content-inherit-xxl,
   .flex-justify-content-inherit-xxl {
     justify-content: inherit !important;
   }
+  .justify-content-initial-xxl,
   .flex-justify-content-initial-xxl {
     justify-content: initial !important;
   }
+  .justify-content-revert-xxl,
   .flex-justify-content-revert-xxl {
     justify-content: revert !important;
   }
+  .justify-content-unset-xxl,
   .flex-justify-content-unset-xxl {
     justify-content: unset !important;
   }
+  .justify-center-xxl,
   .flex-justify-center-xxl {
     justify-content: center !important;
   }
+  .justify-center-safe-xxl,
   .flex-justify-center-safe-xxl {
     justify-content: safe center !important;
   }
+  .justify-center-unsafe-xxl,
   .flex-justify-center-unsafe-xxl {
     justify-content: unsafe center !important;
   }
+  .justify-start-xxl,
   .flex-justify-start-xxl {
     justify-content: flex-start !important;
   }
+  .justify-end-xxl,
   .flex-justify-end-xxl {
     justify-content: flex-end !important;
   }
+  .justify-left-xxl,
   .flex-justify-left-xxl {
     justify-content: left !important;
   }
+  .justify-right-xxl,
   .flex-justify-right-xxl {
     justify-content: right !important;
   }
+  .justify-normal-xxl,
   .flex-justify-normal-xxl {
     justify-content: normal !important;
   }
+  .justify-between-xxl,
   .flex-justify-between-xxl {
     justify-content: space-between !important;
   }
+  .justify-around-xxl,
   .flex-justify-around-xxl {
     justify-content: space-around !important;
   }
+  .justify-evenly-xxl,
   .flex-justify-evenly-xxl {
     justify-content: space-evenly !important;
   }
+  .justify-stretch-xxl,
   .flex-justify-stretch-xxl {
     justify-content: stretch !important;
   }
+  .justify-inherit-xxl,
   .flex-justify-inherit-xxl {
     justify-content: inherit !important;
   }
+  .justify-initial-xxl,
   .flex-justify-initial-xxl {
     justify-content: initial !important;
   }
+  .justify-revert-xxl,
   .flex-justify-revert-xxl {
     justify-content: revert !important;
   }
+  .justify-unset-xxl,
   .flex-justify-unset-xxl {
     justify-content: unset !important;
   }
@@ -6437,372 +7544,495 @@ body {
     align-items: center !important;
     justify-content: center !important;
   }
+  .align-normal-xxxl,
   .flex-align-normal-xxxl {
     align-items: normal !important;
   }
+  .align-stretch-xxxl,
   .flex-align-stretch-xxxl {
     align-items: stretch !important;
   }
+  .align-start-xxxl,
   .flex-align-start-xxxl {
     align-items: flex-start !important;
   }
+  .align-end-xxxl,
   .flex-align-end-xxxl {
     align-items: flex-end !important;
   }
+  .align-baseline-xxxl,
   .flex-align-baseline-xxxl {
     align-items: baseline !important;
   }
+  .align-baseline-first-xxxl,
   .flex-align-baseline-first-xxxl {
     align-items: first baseline !important;
   }
+  .align-baseline-last-xxxl,
   .flex-align-baseline-last-xxxl {
     align-items: last baseline !important;
   }
+  .align-center-xxxl,
   .flex-align-center-xxxl {
     align-items: center !important;
   }
+  .align-center-safe-xxxl,
   .flex-align-center-safe-xxxl {
     align-items: safe center !important;
   }
+  .align-center-unsafe-xxxl,
   .flex-align-center-unsafe-xxxl {
     align-items: unsafe center !important;
   }
+  .align-inherit-xxxl,
   .flex-align-inherit-xxxl {
     align-items: inherit !important;
   }
+  .align-initial-xxxl,
   .flex-align-initial-xxxl {
     align-items: initial !important;
   }
+  .align-revert-xxxl,
   .flex-align-revert-xxxl {
     align-items: revert !important;
   }
+  .align-unset-xxxl,
   .flex-align-unset-xxxl {
     align-items: unset !important;
   }
+  .align-items-normal-xxxl,
   .flex-align-items-normal-xxxl {
     align-items: normal !important;
   }
+  .align-items-stretch-xxxl,
   .flex-align-items-stretch-xxxl {
     align-items: stretch !important;
   }
+  .align-items-start-xxxl,
   .flex-align-items-start-xxxl {
     align-items: flex-start !important;
   }
+  .align-items-end-xxxl,
   .flex-align-items-end-xxxl {
     align-items: flex-end !important;
   }
+  .align-items-baseline-xxxl,
   .flex-align-items-baseline-xxxl {
     align-items: baseline !important;
   }
+  .align-items-baseline-first-xxxl,
   .flex-align-items-baseline-first-xxxl {
     align-items: first baseline !important;
   }
+  .align-items-baseline-last-xxxl,
   .flex-align-items-baseline-last-xxxl {
     align-items: last baseline !important;
   }
+  .align-items-center-xxxl,
   .flex-align-items-center-xxxl {
     align-items: center !important;
   }
+  .align-items-center-safe-xxxl,
   .flex-align-items-center-safe-xxxl {
     align-items: safe center !important;
   }
+  .align-items-center-unsafe-xxxl,
   .flex-align-items-center-unsafe-xxxl {
     align-items: unsafe center !important;
   }
+  .align-items-inherit-xxxl,
   .flex-align-items-inherit-xxxl {
     align-items: inherit !important;
   }
+  .align-items-initial-xxxl,
   .flex-align-items-initial-xxxl {
     align-items: initial !important;
   }
+  .align-items-revert-xxxl,
   .flex-align-items-revert-xxxl {
     align-items: revert !important;
   }
+  .align-items-unset-xxxl,
   .flex-align-items-unset-xxxl {
     align-items: unset !important;
   }
+  .align-self-auto-xxxl,
   .flex-align-self-auto-xxxl {
     align-self: auto !important;
   }
+  .align-self-normal-xxxl,
   .flex-align-self-normal-xxxl {
     align-self: normal !important;
   }
+  .align-self-start-xxxl,
   .flex-align-self-start-xxxl {
     align-self: flex-start !important;
   }
+  .align-self-end-xxxl,
   .flex-align-self-end-xxxl {
     align-self: flex-end !important;
   }
+  .align-self-center-xxxl,
   .flex-align-self-center-xxxl {
     align-self: center !important;
   }
+  .align-self-center-safe-xxxl,
   .flex-align-self-center-safe-xxxl {
     align-self: safe center !important;
   }
+  .align-self-center-unsafe-xxxl,
   .flex-align-self-center-unsafe-xxxl {
     align-self: unsafe center !important;
   }
+  .align-self-baseline-xxxl,
   .flex-align-self-baseline-xxxl {
     align-self: baseline !important;
   }
+  .align-self-baseline-first-xxxl,
   .flex-align-self-baseline-first-xxxl {
     align-self: first baseline !important;
   }
+  .align-self-baseline-last-xxxl,
   .flex-align-self-baseline-last-xxxl {
     align-self: last baseline !important;
   }
+  .align-self-stretch-xxxl,
   .flex-align-self-stretch-xxxl {
     align-self: stretch !important;
   }
+  .align-self-inherit-xxxl,
   .flex-align-self-inherit-xxxl {
     align-self: inherit !important;
   }
+  .align-self-initial-xxxl,
   .flex-align-self-initial-xxxl {
     align-self: initial !important;
   }
+  .align-self-revert-xxxl,
   .flex-align-self-revert-xxxl {
     align-self: revert !important;
   }
+  .align-self-unset-xxxl,
   .flex-align-self-unset-xxxl {
     align-self: unset !important;
   }
+  .align-content-normal-xxxl,
   .flex-align-content-normal-xxxl {
     align-content: normal !important;
   }
+  .align-content-start-xxxl,
   .flex-align-content-start-xxxl {
     align-content: flex-start !important;
   }
+  .align-content-end-xxxl,
   .flex-align-content-end-xxxl {
     align-content: flex-end !important;
   }
+  .align-content-baseline-xxxl,
   .flex-align-content-baseline-xxxl {
     align-content: baseline !important;
   }
+  .align-content-baseline-first-xxxl,
   .flex-align-content-baseline-first-xxxl {
     align-content: first baseline !important;
   }
+  .align-content-baseline-last-xxxl,
   .flex-align-content-baseline-last-xxxl {
     align-content: last baseline !important;
   }
+  .align-content-between-xxxl,
   .flex-align-content-between-xxxl {
     align-content: space-between !important;
   }
+  .align-content-around-xxxl,
   .flex-align-content-around-xxxl {
     align-content: space-around !important;
   }
+  .align-content-evenly-xxxl,
   .flex-align-content-evenly-xxxl {
     align-content: space-evenly !important;
   }
+  .align-content-stretch-xxxl,
   .flex-align-content-stretch-xxxl {
     align-content: stretch !important;
   }
+  .align-content-center-xxxl,
   .flex-align-content-center-xxxl {
     align-content: center !important;
   }
+  .align-content-center-safe-xxxl,
   .flex-align-content-center-safe-xxxl {
     align-content: safe center !important;
   }
+  .align-content-center-unsafe-xxxl,
   .flex-align-content-center-unsafe-xxxl {
     align-content: unsafe center !important;
   }
+  .align-content-inherit-xxxl,
   .flex-align-content-inherit-xxxl {
     align-content: inherit !important;
   }
+  .align-content-initial-xxxl,
   .flex-align-content-initial-xxxl {
     align-content: initial !important;
   }
+  .align-content-revert-xxxl,
   .flex-align-content-revert-xxxl {
     align-content: revert !important;
   }
+  .align-content-unset-xxxl,
   .flex-align-content-unset-xxxl {
     align-content: unset !important;
   }
+  .justify-items-normal-xxxl,
   .flex-justify-items-normal-xxxl {
     justify-items: normal !important;
   }
+  .justify-items-stretch-xxxl,
   .flex-justify-items-stretch-xxxl {
     justify-items: stretch !important;
   }
+  .justify-items-start-xxxl,
   .flex-justify-items-start-xxxl {
     justify-items: flex-start !important;
   }
+  .justify-items-end-xxxl,
   .flex-justify-items-end-xxxl {
     justify-items: flex-end !important;
   }
+  .justify-items-left-xxxl,
   .flex-justify-items-left-xxxl {
     justify-items: left !important;
   }
+  .justify-items-right-xxxl,
   .flex-justify-items-right-xxxl {
     justify-items: right !important;
   }
+  .justify-items-baseline-xxxl,
   .flex-justify-items-baseline-xxxl {
     justify-items: baseline !important;
   }
+  .justify-items-baseline-first-xxxl,
   .flex-justify-items-baseline-first-xxxl {
     justify-items: first baseline !important;
   }
+  .justify-items-baseline-last-xxxl,
   .flex-justify-items-baseline-last-xxxl {
     justify-items: last baseline !important;
   }
+  .justify-items-center-xxxl,
   .flex-justify-items-center-xxxl {
     justify-items: center !important;
   }
+  .justify-items-center-safe-xxxl,
   .flex-justify-items-center-safe-xxxl {
     justify-items: safe center !important;
   }
+  .justify-items-center-unsafe-xxxl,
   .flex-justify-items-center-unsafe-xxxl {
     justify-items: unsafe center !important;
   }
+  .justify-items-inherit-xxxl,
   .flex-justify-items-inherit-xxxl {
     justify-items: inherit !important;
   }
+  .justify-items-initial-xxxl,
   .flex-justify-items-initial-xxxl {
     justify-items: initial !important;
   }
+  .justify-items-revert-xxxl,
   .flex-justify-items-revert-xxxl {
     justify-items: revert !important;
   }
+  .justify-items-unset-xxxl,
   .flex-justify-items-unset-xxxl {
     justify-items: unset !important;
   }
+  .justify-self-inherit-xxxl,
   .flex-justify-self-inherit-xxxl {
     justify-self: inherit !important;
   }
+  .justify-self-initial-xxxl,
   .flex-justify-self-initial-xxxl {
     justify-self: initial !important;
   }
+  .justify-self-revert-xxxl,
   .flex-justify-self-revert-xxxl {
     justify-self: revert !important;
   }
+  .justify-self-unset-xxxl,
   .flex-justify-self-unset-xxxl {
     justify-self: unset !important;
   }
+  .justify-self-auto-xxxl,
   .flex-justify-self-auto-xxxl {
     justify-self: auto !important;
   }
+  .justify-self-normal-xxxl,
   .flex-justify-self-normal-xxxl {
     justify-self: normal !important;
   }
+  .justify-self-start-xxxl,
   .flex-justify-self-start-xxxl {
     justify-self: flex-start !important;
   }
+  .justify-self-end-xxxl,
   .flex-justify-self-end-xxxl {
     justify-self: flex-end !important;
   }
+  .justify-self-center-xxxl,
   .flex-justify-self-center-xxxl {
     justify-self: center !important;
   }
+  .justify-self-stretch-xxxl,
   .flex-justify-self-stretch-xxxl {
     justify-self: stretch !important;
   }
+  .justify-self-baseline-xxxl,
   .flex-justify-self-baseline-xxxl {
     justify-self: baseline !important;
   }
+  .justify-self-baseline-first-xxxl,
   .flex-justify-self-baseline-first-xxxl {
     justify-self: first baseline !important;
   }
+  .justify-self-baseline-last-xxxl,
   .flex-justify-self-baseline-last-xxxl {
     justify-self: last baseline !important;
   }
+  .justify-self-left-xxxl,
   .flex-justify-self-left-xxxl {
     justify-self: left !important;
   }
+  .justify-self-right-xxxl,
   .flex-justify-self-right-xxxl {
     justify-self: right !important;
   }
+  .justify-content-center-xxxl,
   .flex-justify-content-center-xxxl {
     justify-content: center !important;
   }
+  .justify-content-center-safe-xxxl,
   .flex-justify-content-center-safe-xxxl {
     justify-content: safe center !important;
   }
+  .justify-content-center-unsafe-xxxl,
   .flex-justify-content-center-unsafe-xxxl {
     justify-content: unsafe center !important;
   }
+  .justify-content-start-xxxl,
   .flex-justify-content-start-xxxl {
     justify-content: flex-start !important;
   }
+  .justify-content-end-xxxl,
   .flex-justify-content-end-xxxl {
     justify-content: flex-end !important;
   }
+  .justify-content-left-xxxl,
   .flex-justify-content-left-xxxl {
     justify-content: left !important;
   }
+  .justify-content-right-xxxl,
   .flex-justify-content-right-xxxl {
     justify-content: right !important;
   }
+  .justify-content-normal-xxxl,
   .flex-justify-content-normal-xxxl {
     justify-content: normal !important;
   }
+  .justify-content-between-xxxl,
   .flex-justify-content-between-xxxl {
     justify-content: space-between !important;
   }
+  .justify-content-around-xxxl,
   .flex-justify-content-around-xxxl {
     justify-content: space-around !important;
   }
+  .justify-content-evenly-xxxl,
   .flex-justify-content-evenly-xxxl {
     justify-content: space-evenly !important;
   }
+  .justify-content-stretch-xxxl,
   .flex-justify-content-stretch-xxxl {
     justify-content: stretch !important;
   }
+  .justify-content-inherit-xxxl,
   .flex-justify-content-inherit-xxxl {
     justify-content: inherit !important;
   }
+  .justify-content-initial-xxxl,
   .flex-justify-content-initial-xxxl {
     justify-content: initial !important;
   }
+  .justify-content-revert-xxxl,
   .flex-justify-content-revert-xxxl {
     justify-content: revert !important;
   }
+  .justify-content-unset-xxxl,
   .flex-justify-content-unset-xxxl {
     justify-content: unset !important;
   }
+  .justify-center-xxxl,
   .flex-justify-center-xxxl {
     justify-content: center !important;
   }
+  .justify-center-safe-xxxl,
   .flex-justify-center-safe-xxxl {
     justify-content: safe center !important;
   }
+  .justify-center-unsafe-xxxl,
   .flex-justify-center-unsafe-xxxl {
     justify-content: unsafe center !important;
   }
+  .justify-start-xxxl,
   .flex-justify-start-xxxl {
     justify-content: flex-start !important;
   }
+  .justify-end-xxxl,
   .flex-justify-end-xxxl {
     justify-content: flex-end !important;
   }
+  .justify-left-xxxl,
   .flex-justify-left-xxxl {
     justify-content: left !important;
   }
+  .justify-right-xxxl,
   .flex-justify-right-xxxl {
     justify-content: right !important;
   }
+  .justify-normal-xxxl,
   .flex-justify-normal-xxxl {
     justify-content: normal !important;
   }
+  .justify-between-xxxl,
   .flex-justify-between-xxxl {
     justify-content: space-between !important;
   }
+  .justify-around-xxxl,
   .flex-justify-around-xxxl {
     justify-content: space-around !important;
   }
+  .justify-evenly-xxxl,
   .flex-justify-evenly-xxxl {
     justify-content: space-evenly !important;
   }
+  .justify-stretch-xxxl,
   .flex-justify-stretch-xxxl {
     justify-content: stretch !important;
   }
+  .justify-inherit-xxxl,
   .flex-justify-inherit-xxxl {
     justify-content: inherit !important;
   }
+  .justify-initial-xxxl,
   .flex-justify-initial-xxxl {
     justify-content: initial !important;
   }
+  .justify-revert-xxxl,
   .flex-justify-revert-xxxl {
     justify-content: revert !important;
   }
+  .justify-unset-xxxl,
   .flex-justify-unset-xxxl {
     justify-content: unset !important;
   }
