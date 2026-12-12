@@ -1,6 +1,7 @@
 # Input Mask
 
 The Input Mask component provides input field masking functionality, allowing users to enter data in a predefined format. It enforces input patterns and provides visual guidance through placeholder characters.
+Pasting text inserts valid characters into editable mask positions while preserving mask literals.
 
 ## Dependencies
 

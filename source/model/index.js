@@ -1,3 +1,3 @@
-import Model from "@olton/model";
+import Reactive from '@olton/reactive';
 
-globalThis.Model = Model;
+globalThis.Reactive = Reactive;

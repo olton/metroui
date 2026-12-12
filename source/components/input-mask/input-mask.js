@@ -135,6 +135,10 @@
                     const code = e.code;
                     const key = e.key;
 
+                    if (e.ctrlKey || e.metaKey || e.altKey || (e.shiftKey && code === "Insert")) {
+                        return true;
+                    }
+
                     if (code === "ArrowRight" || code === "End" || code === "Tab") {
                         return true;
                     }
@@ -183,6 +187,64 @@
             );
 
             element.on(
+                "paste",
+                function (e) {
+                    if (!e.clipboardData) {
+                        return;
+                    }
+
+                    e.preventDefault();
+
+                    const pastedText = e.clipboardData.getData("text/plain") || e.clipboardData.getData("text");
+                    const selectionStart = this.selectionStart;
+                    const selectionEnd = this.selectionEnd;
+                    const value = this.value.split("");
+                    const originalValue = this.value;
+                    let pos = Math.max(selectionStart, editableStart);
+
+                    for (let i = Math.max(selectionStart, editableStart); i < selectionEnd; i++) {
+                        if (checkEditableChar(i)) {
+                            value[i] = that.mask[i];
+                        }
+                    }
+
+                    for (const char of pastedText) {
+                        let matchedLiteral = false;
+
+                        while (pos < that.length && !checkEditableChar(pos)) {
+                            if (char === that.mask[pos]) {
+                                pos++;
+                                matchedLiteral = true;
+                                break;
+                            }
+                            pos++;
+                        }
+
+                        if (matchedLiteral) {
+                            continue;
+                        }
+
+                        if (pos >= that.length) {
+                            break;
+                        }
+
+                        if (that.pattern.test(char)) {
+                            value[pos] = o.onChar === Metro.noop ? char : Metro.utils.exec(o.onChar, [char], this);
+                            pos = findNextEditablePosition(pos + 1);
+                        }
+                    }
+
+                    this.value = value.join("");
+                    setPosition(findNextEditablePosition(pos));
+
+                    if (this.value !== originalValue) {
+                        element.trigger("input");
+                    }
+                },
+                { ns: id },
+            );
+
+            element.on(
                 "keyup",
                 function () {
                     clearThresholdInterval();
@@ -224,6 +286,7 @@
             element.off("focus", { ns: id });
             element.off("click", { ns: id });
             element.off("keydown", { ns: id });
+            element.off("paste", { ns: id });
             element.off("keyup", { ns: id });
 
             return element;

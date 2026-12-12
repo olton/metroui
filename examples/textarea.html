@@ -1,54 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<!--    <link href="../metro/css/metro-reset.css?ver=@@b-version" rel="stylesheet">-->
-    <link href="../lib/metro.css" rel="stylesheet">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <!--    <link href="../metro/css/metro-reset.css?ver=@@b-version" rel="stylesheet">-->
+    <link href="../lib/metro.css" rel="stylesheet" />
 
     <title>Test Textarea - Metro UI :: Popular HTML, CSS and JS library</title>
-
-</head>
-<body class="cloak h-100-vh">
-<nav data-role="appbar" class="border-bottom bd-default" data-expand="true">
-    <div class="app-bar-item-static no-hover">
+  </head>
+  <body class="cloak h-100-vh">
+    <nav data-role="appbar" class="border-bottom bd-default" data-expand="true">
+      <div class="app-bar-item-static no-hover">
         <div class="text-leader">Component Name</div>
-    </div>
-    <div class="app-bar-item-static no-hover">
-        <input type="checkbox" data-role="theme-switcher"/>
-    </div>
-</nav>
-<div class="container">
-    <h1>Textarea test page</h1>
+      </div>
+      <div class="app-bar-item-static no-hover">
+        <input type="checkbox" data-role="theme-switcher" />
+      </div>
+    </nav>
+    <div class="container">
+      <h1>Textarea test page</h1>
 
-    <div class="example">
+      <div class="example">
         <textarea data-role="textarea" disabled></textarea>
-    </div>
+      </div>
 
-    <div class="example">
-        <textarea data-role="textarea"></textarea>
-    </div>
+      <div class="example mt-2">
+        <textarea data-role="textarea" id="filling-textarea"></textarea>
+        <button onclick="fill()">Fill</button>
+      </div>
 
-    <div class="example mt-10">
+      <div class="example mt-10">
         <textarea data-role="textarea" data-max-height="300" class="scrollbar-type-1"></textarea>
-    </div>
+      </div>
 
-    <div class="example mt-10">
+      <div class="example mt-10">
         <textarea data-role="textarea" data-max-height="300" class="scrollbar-type-1" data-label="Text" data-cls-label="mt-4"></textarea>
-    </div>
+      </div>
 
-    <div class="example mt-10">
+      <div class="example mt-10">
         <textarea data-role="textarea" data-initial-height="36"></textarea>
-    </div>
+      </div>
 
-    <div class="example mt-10 d-flex gap-4 ">
-        <input type="text" data-role="input" class="medium w-50">
+      <div class="example mt-10 d-flex gap-4">
+        <input type="text" data-role="input" class="medium w-50" />
         <textarea data-role="textarea" class="w-50"></textarea>
+      </div>
     </div>
-</div>
 
-<script src="../lib/metro.js"></script>
-<script>
-</script>
-</body>
+    <script src="../lib/metro.js"></script>
+    <script>
+      function fill() {
+        const data = `<div class="container">
+            <h1>Textarea test page</h1>
+
+            <div class="example">
+                <textarea data-role="textarea" disabled></textarea>
+            </div>
+
+            <div class="example">
+                <textarea data-role="textarea"></textarea>
+            </div>
+
+            <div class="example mt-10">
+                <textarea data-role="textarea" data-max-height="300" class="scrollbar-type-1"></textarea>
+            </div>
+
+            <div class="example mt-10">
+                <textarea data-role="textarea" data-max-height="300" class="scrollbar-type-1" data-label="Text" data-cls-label="mt-4"></textarea>
+            </div>
+
+            <div class="example mt-10">
+                <textarea data-role="textarea" data-initial-height="36"></textarea>
+            </div>
+
+            <div class="example mt-10 d-flex gap-4 ">
+                <input type="text" data-role="input" class="medium w-50">
+                <textarea data-role="textarea" class="w-50"></textarea>
+            </div>
+        </div>
+        `;
+        Metro.getPlugin('#filling-textarea', 'textarea').val(data);
+      }
+    </script>
+  </body>
 </html>
