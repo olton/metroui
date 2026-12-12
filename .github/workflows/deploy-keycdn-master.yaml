@@ -37,7 +37,7 @@ jobs:
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
         with:
           server: ftp.keycdn.com
-          username: metro4
+          username: metroui
           password: ${{ secrets.FTP_PASSWORD_KEYCDN }}
           dangerous-clean-slate: true
           local-dir: ./lib/
@@ -47,7 +47,7 @@ jobs:
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
         with:
           server: ftp.keycdn.com
-          username: metro4
+          username: metroui
           password: ${{ secrets.FTP_PASSWORD_KEYCDN }}
           dangerous-clean-slate: true
           local-dir: ./lib/
