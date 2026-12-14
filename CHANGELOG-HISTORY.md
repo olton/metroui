@@ -1,5 +1,9 @@
 # Changelog
 
+### 5.2.1
+
+- [x] Fixed issue with programmatically inserting value into input-mask.
+
 ### 5.2.0
 
 - [x] Fixed method `getTabByTitle()` in `page-control`, added prop `hasMenu: $el.attr("data-menu") !== "false"` to method `createStruct()` (issues 2007, 2008)

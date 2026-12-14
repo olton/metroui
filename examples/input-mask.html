@@ -1,79 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <link href="../lib/metro.css" rel="stylesheet">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <link href="../lib/metro.css" rel="stylesheet" />
 
     <title>Test InputMask - Metro UI :: Popular HTML, CSS and JS library</title>
-</head>
-<body class="m4-cloak">
+  </head>
+  <body class="m4-cloak">
     <div class="container">
-        <h1>InputMask test page</h1>
-        <div class="example">
-            <input type="text" class="mono"
-                   data-role="input, input-mask"
-                   data-mask="+38 (___) ___-____"
-                   data-mask-editable-start="5"
-                   data-mask-pattern="\d"
-                   value="+38 (123) 456-7890"
-                   data-label="Phone number:"
-            >
-            <input type="text"
-                   data-role="input, input-mask"
-                   data-mask="DD/MM/YYYY"
-                   data-mask-pattern="\d"
-                   data-mask-placeholder="DMY"
-                   value=""
-                   data-label="Date:"
-            >
-            <input type="text"
-                   data-role="input, input-mask"
-                   data-mask="DD/MM/YYYY"
-                   data-mask-pattern="\d"
-                   data-mask-placeholder="DMY"
-                   value="21/12/1972"
-                   data-label="Date:"
-            >
-            <input type="text"
-                   data-role="input, input-mask"
-                   data-mask="hh:mm"
-                   data-mask-pattern="\d"
-                   data-mask-placeholder="hm"
-                   value=""
-                   data-label="Time:"
-            >
-            <input type="text"
-                   data-role="input, input-mask"
-                   data-mask="**** **** **** ****"
-                   data-mask-placeholder="*"
-                   data-mask-pattern="\d"
-                   data-label="Credit card:"
-            >
-            <input type="text"
-                   data-role="input, input-mask"
-                   data-mask="____-_AB_-_CD_-____"
-                   data-mask-pattern="\w"
-                   data-label="Custom:"
-                   data-on-char="changeChar"
-            >
-            <input type="text"
-                   data-role="input, input-mask"
-                   data-mask="____-_AB_-_CD_-____"
-                   data-label="Custom:"
-            >
+      <h1>InputMask test page</h1>
+      <div class="example">
+        <input
+          type="text"
+          class="mono"
+          data-role="input, input-mask"
+          data-mask="+38 (___) ___-____"
+          data-mask-editable-start="5"
+          data-mask-pattern="\d"
+          value="+38 (123) 456-7890"
+          data-label="Phone number:"
+        />
+        <input
+          type="text"
+          data-role="input, input-mask"
+          data-mask="DD/MM/YYYY"
+          data-mask-pattern="\d"
+          data-mask-placeholder="DMY"
+          value=""
+          data-label="Date:"
+        />
+        <input
+          type="text"
+          data-role="input, input-mask"
+          data-mask="DD/MM/YYYY"
+          data-mask-pattern="\d"
+          data-mask-placeholder="DMY"
+          value="21/12/1972"
+          data-label="Date:"
+        />
+        <input
+          type="text"
+          data-role="input, input-mask"
+          data-mask="hh:mm"
+          data-mask-pattern="\d"
+          data-mask-placeholder="hm"
+          value=""
+          data-label="Time:"
+        />
+        <input
+          type="text"
+          id="credit-card"
+          data-role="input, input-mask"
+          data-mask="**** **** **** ****"
+          data-mask-placeholder="*"
+          data-mask-pattern="\d"
+          data-label="Credit card:"
+        />
+        <div>
+          <button type="button" onclick="document.getElementById('credit-card').value = '1234 5678 9012 3456'">Fill Card Value</button>
         </div>
+        <input
+          type="text"
+          data-role="input, input-mask"
+          data-mask="____-_AB_-_CD_-____"
+          data-mask-pattern="\w"
+          data-label="Custom:"
+          data-on-char="changeChar"
+        />
+        <input type="text" data-role="input, input-mask" data-mask="____-_AB_-_CD_-____" data-label="Custom:" />
+      </div>
     </div>
 
-<script src="../lib/metro.js"></script>
-<script>
-    function changeChar(char) {
-        if (char.toLowerCase() === "x") {
-            return "Y";
+    <script src="../lib/metro.js"></script>
+    <script>
+      function changeChar(char) {
+        if (char.toLowerCase() === 'x') {
+          return 'Y';
         } else {
-            return 'Z';
+          return 'Z';
         }
-    }
-</script>
-</body>
+      }
+    </script>
+  </body>
 </html>

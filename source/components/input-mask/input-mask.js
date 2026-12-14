@@ -108,6 +108,14 @@
             };
 
             element.on(
+                "input change",
+                function () {
+                    this.value = that._formatValue(this.value);
+                },
+                { ns: id },
+            );
+
+            element.on(
                 "change",
                 function () {
                     if (this.value === "") {
@@ -259,23 +267,36 @@
         },
 
         _showValue: function () {
-            const elem = this.elem;
-            const a = new Array(this.length);
-            let val;
+            this.elem.value = this._formatValue(this.elem.value);
+        },
 
-            if (!elem.value) {
-                elem.value = this.mask;
-            } else {
-                val = elem.value;
-                $.each(this.maskArray, (i, v) => {
-                    if (val[i] !== v && !this.pattern.test(val[i])) {
-                        a[i] = this.mask[i];
-                    } else {
-                        a[i] = val[i];
+        _formatValue: function (value) {
+            const formattedValue = this.maskArray.slice();
+            let position = 0;
+
+            for (const char of value) {
+                while (position < this.length) {
+                    if (!this.placeholder.includes(this.mask[position])) {
+                        if (char === this.mask[position]) {
+                            position++;
+                            break;
+                        }
+                        position++;
+                        continue;
                     }
-                });
-                this.elem.value = a.join("");
+
+                    if (this.pattern.test(char)) {
+                        formattedValue[position] =
+                            this.options.onChar === Metro.noop
+                                ? char
+                                : Metro.utils.exec(this.options.onChar, [char], this.elem);
+                        position++;
+                    }
+                    break;
+                }
             }
+
+            return formattedValue.join("");
         },
 
         destroy: function () {
@@ -283,6 +304,7 @@
             const id = this.id;
 
             element.off("change", { ns: id });
+            element.off("input", { ns: id });
             element.off("focus", { ns: id });
             element.off("click", { ns: id });
             element.off("keydown", { ns: id });
