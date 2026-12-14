@@ -153,12 +153,13 @@
         e.stopPropagation();
       });
 
-      if (o.autoSize) {
-        element.on(`${Metro.events.inputchange} ${Metro.events.keyup}`, function () {
+      element.on(`input change`, function (e) {
+        console.log(this.value);
+        if (o.autoSize) {
           fakeTextarea.val(this.value);
           that.resize();
-        });
-      }
+        }
+      });
 
       element.on(Metro.events.blur, () => {
         textarea.removeClass('focused');
